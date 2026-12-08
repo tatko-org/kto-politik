@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowRight, BadgeCheck } from '@lucide/svelte';
   import DirectoryFilters from '$lib/components/DirectoryFilters.svelte';
   import { coalitions2023, hasEuropeanRepresentation, matchesSearch, parties, partyTypes } from '$lib/catalog';
@@ -40,7 +41,7 @@
     <ul class="grid gap-3 md:grid-cols-2 lg:grid-cols-3" aria-label="Politické strany a hnutia">
       {#each filtered as party (party.id)}
         <li class="surface min-w-0 overflow-hidden">
-          <a href={`/strany/${party.slug}/`} class="group flex h-full flex-col gap-3 p-4 hover:bg-secondary/50 focus-visible:outline-offset-[-3px] sm:p-5">
+          <a href={`${base}/strany/${party.slug}/`} class="group flex h-full flex-col gap-3 p-4 hover:bg-secondary/50 focus-visible:outline-offset-[-3px] sm:p-5">
             <div class="flex items-start justify-between gap-2">
               <div><p class="text-xs font-semibold text-muted">{party.type ? partyTypes[party.type] : 'Politický subjekt'}</p><h2 class="mt-1 font-bold tracking-tight group-hover:text-primary">{party.name}</h2></div>
               <ArrowRight size={17} class="mt-1 shrink-0 text-primary" aria-hidden="true" />

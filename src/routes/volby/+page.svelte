@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowRight, ArrowUpRight, Vote } from '@lucide/svelte';
   import { formatDate } from '$lib/catalog';
   import { electionIds, elections } from '$lib/elections';
@@ -19,7 +20,7 @@
     {#each electionIds as id (id)}
       {@const election = elections[id]}
       <li class="surface min-w-0 overflow-hidden">
-        <a class="flex h-full items-start gap-4 p-5 hover:bg-secondary/50 focus-visible:outline-offset-[-3px] sm:p-6" href={`/volby/${id}/`}>
+        <a class="flex h-full items-start gap-4 p-5 hover:bg-secondary/50 focus-visible:outline-offset-[-3px] sm:p-6" href={`${base}/volby/${id}/`}>
           <span class="label-icon"><Vote size={21} aria-hidden="true" /></span>
           <div class="flex-1">
             <h2 class="text-lg font-bold tracking-tight">{election.title}</h2>
@@ -30,5 +31,5 @@
       </li>
     {/each}
   </ul>
-  <p class="mt-6 text-sm text-muted">Hľadáte osoby, ktoré majú mandát teraz? <a class="inline-link" href="/parlament/">Zoznam poslancov NR SR <ArrowUpRight size={13} class="inline" aria-hidden="true" /></a></p>
+  <p class="mt-6 text-sm text-muted">Hľadáte osoby, ktoré majú mandát teraz? <a class="inline-link" href={`${base}/parlament/`}>Zoznam poslancov NR SR <ArrowUpRight size={13} class="inline" aria-hidden="true" /></a></p>
 </div>

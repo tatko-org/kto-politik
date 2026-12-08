@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { onMount } from 'svelte';
   import { ChevronLeft, ChevronRight } from '@lucide/svelte';
   import { buildSourcePrompt, normalizeSearch } from '$lib/catalog';
@@ -41,7 +42,7 @@
   async function fetchCandidates(signal?: AbortSignal) {
     failure = false;
     try {
-      const response = await fetch(`/data/volby/${id}.json`, { signal });
+      const response = await fetch(`${base}/data/volby/${id}.json`, { signal });
       if (!response.ok) throw new Error(String(response.status));
       snapshot = await response.json() as ElectionSnapshot;
     } catch (error) {
@@ -100,7 +101,7 @@
       {#each visible as row (candidateKey(row))}
         {@const entry = describeCandidacy(id, row, snapshot)}
         {@const context = candidacyContext(entry)}
-        <PersonRow name={entry.name} href={candidateHref(id, row)} subtitle={ballotPosition(entry)} description={entry.nomination}
+        <PersonRow name={entry.name} href={base + candidateHref(id, row)} subtitle={ballotPosition(entry)} description={entry.nomination}
           note={candidacyLocation(entry)} badge={entry.outcome ? outcomeLabels[entry.outcome] : undefined}
           query={`"${entry.name}" ${context}`} makePrompt={(url) => buildSourcePrompt(entry.name, context, [entry.source.url], url)}
           source={{ url: entry.source.url, label: `Zdroj kandidatúry · ${entry.source.label}` }} />

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { onMount } from 'svelte';
   import { ArrowLeft, ArrowUpRight } from '@lucide/svelte';
   import CandidacyDetails from '$lib/components/CandidacyDetails.svelte';
@@ -14,7 +15,7 @@
   const query = $derived(searchQuery(person));
   let origin = $state('');
   onMount(() => { origin = window.location.origin; });
-  const prompt = $derived(buildPrompt(person, origin ? new URL(`/politici/${person.slug}/`, origin).href : undefined));
+  const prompt = $derived(buildPrompt(person, origin ? new URL(`${base}/politici/${person.slug}/`, origin).href : undefined));
 </script>
 
 <svelte:head>
@@ -23,7 +24,7 @@
 </svelte:head>
 
 <div class="shell pt-7 sm:pt-10">
-  <a class="inline-link inline-flex items-center gap-2 text-sm" href="/politici/"><ArrowLeft size={16} aria-hidden="true" /> Všetci politici a političky</a>
+  <a class="inline-link inline-flex items-center gap-2 text-sm" href={`${base}/politici/`}><ArrowLeft size={16} aria-hidden="true" /> Všetci politici a političky</a>
   <header class="mt-5 rounded-2xl bg-neutral px-6 py-7 text-neutral-content sm:px-9 sm:py-9">
     <p class="eyebrow text-[#f3c9a5]">Profil osoby</p>
     <h1 class="page-title mt-3">{person.name}</h1>
@@ -63,7 +64,7 @@
                 <p class="font-semibold">
                   {#if entry.party}
                     {#if normalizeSearch(entry.label) !== normalizeSearch(entry.party.name)}{entry.label}{' · '}{/if}
-                    <a class="inline-link" href={`/strany/${entry.party.slug}/`}>{entry.party.name}</a>
+                    <a class="inline-link" href={`${base}/strany/${entry.party.slug}/`}>{entry.party.name}</a>
                   {:else}
                     {entry.label}
                   {/if}

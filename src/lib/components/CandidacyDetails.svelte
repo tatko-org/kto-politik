@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowUpRight } from '@lucide/svelte';
   import { formatDate } from '$lib/catalog';
   import { elections, outcomeLabels } from '$lib/elections';
@@ -13,7 +14,7 @@
   <ul class="mt-2 divide-y divide-line">
     {#each entries as entry (`${entry.id}:${entry.key}`)}
       <li class="grid gap-1.5 py-3 last:pb-0">
-        <p class="text-sm font-semibold"><a class="inline-link" href={`/volby/${entry.id}/`}>{elections[entry.id].title}</a></p>
+        <p class="text-sm font-semibold"><a class="inline-link" href={`${base}/volby/${entry.id}/`}>{elections[entry.id].title}</a></p>
         <p class="font-semibold">{entry.nomination}</p>
         <p class="text-sm text-muted">{ballotPosition(entry)}{#if entry.area} · {candidacyLocation(entry)}{/if}</p>
         {#if entry.outcome}<span class="badge badge-sm badge-secondary">{outcomeLabels[entry.outcome]}</span>{/if}

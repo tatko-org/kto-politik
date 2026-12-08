@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowLeft, ArrowUpRight } from '@lucide/svelte';
   import { formatDate } from '$lib/catalog';
   import ElectionResults from '$lib/components/ElectionResults.svelte';
@@ -18,10 +19,10 @@
 </svelte:head>
 
 <div class="shell pt-7 sm:pt-10">
-  <a class="inline-link inline-flex items-center gap-2 text-sm" href="/volby/"><ArrowLeft size={16} aria-hidden="true" /> Všetky voľby</a>
+  <a class="inline-link inline-flex items-center gap-2 text-sm" href={`${base}/volby/`}><ArrowLeft size={16} aria-hidden="true" /> Všetky voľby</a>
   <nav class="mt-4 flex flex-wrap gap-2" aria-label="Výber volieb">
     {#each electionIds as id (id)}
-      <a class="btn btn-sm {id === data.id ? 'btn-primary' : 'btn-outline'}" href={`/volby/${id}/`} aria-current={id === data.id ? 'page' : undefined}>{elections[id].short}</a>
+      <a class="btn btn-sm {id === data.id ? 'btn-primary' : 'btn-outline'}" href={`${base}/volby/${id}/`} aria-current={id === data.id ? 'page' : undefined}>{elections[id].short}</a>
     {/each}
   </nav>
   <header class="mt-5 rounded-2xl bg-neutral px-6 py-7 text-neutral-content sm:px-9 sm:py-9">

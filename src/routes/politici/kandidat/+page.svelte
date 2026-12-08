@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { browser } from '$app/environment';
   import { page } from '$app/state';
   import { ArrowLeft } from '@lucide/svelte';
@@ -27,14 +28,14 @@
     result = { status: 'loading' };
     void (async () => {
       try {
-        const response = await fetch(`/data/volby/${id}.json`, { signal });
+        const response = await fetch(`${base}/data/volby/${id}.json`, { signal });
         if (!response.ok) throw new Error(String(response.status));
         const snapshot: ElectionSnapshot = await response.json();
         if (signal.aborted) return;
         const row = findCandidate(snapshot, key, name);
         result = row ? {
           status: 'ready', entry: describeCandidacy(id, row, snapshot),
-          href: new URL(candidateHref(id, row), window.location.origin).href
+          href: new URL(base + candidateHref(id, row), window.location.origin).href
         } : { status: 'missing' };
       } catch {
         if (!signal.aborted) result = { status: 'failed' };
@@ -49,7 +50,7 @@
 </svelte:head>
 
 <div class="shell pt-7 sm:pt-10">
-  <a class="inline-link inline-flex items-center gap-2 text-sm" href={electionId ? `/volby/${electionId}/` : '/volby/'}><ArrowLeft size={16} aria-hidden="true" /> {electionId ? elections[electionId].title : 'Všetky voľby'}</a>
+  <a class="inline-link inline-flex items-center gap-2 text-sm" href={base + (electionId ? `/volby/${electionId}/` : '/volby/')}><ArrowLeft size={16} aria-hidden="true" /> {electionId ? elections[electionId].title : 'Všetky voľby'}</a>
   {#if result.status === 'ready'}
     {@const { entry, href } = result}
     {@const context = candidacyContext(entry)}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowLeft, BadgeCheck } from '@lucide/svelte';
   import CatalogPersonRow from '$lib/components/CatalogPersonRow.svelte';
   import SourceLink from '$lib/components/SourceLink.svelte';
@@ -15,7 +16,7 @@
 </svelte:head>
 
 <div class="shell pt-7 sm:pt-10">
-  <a class="inline-link inline-flex items-center gap-2 text-sm" href="/strany/"><ArrowLeft size={16} aria-hidden="true" /> Všetky strany a hnutia</a>
+  <a class="inline-link inline-flex items-center gap-2 text-sm" href={`${base}/strany/`}><ArrowLeft size={16} aria-hidden="true" /> Všetky strany a hnutia</a>
   <header class="mt-5 rounded-2xl bg-neutral px-6 py-7 text-neutral-content sm:px-9 sm:py-9">
     <p class="eyebrow text-[#f3c9a5]">{party.type ? partyTypes[party.type] : 'Politický subjekt'}</p>
     <h1 class="page-title mt-3">{party.name}</h1>

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { buildPrompt, institutionLabels, primaryRole, relationshipLabels, searchQuery } from '$lib/catalog';
   import type { Person } from '$lib/catalog-schema';
   import { mpTitle, parliamentBySlug } from '$lib/person-records';
@@ -13,7 +14,7 @@
     : relationship && `${relationshipLabels[relationship.kind]}: ${relationship.label}`));
 </script>
 
-<PersonRow name={person.name} href={`/politici/${person.slug}/`}
+<PersonRow name={person.name} href={`${base}/politici/${person.slug}/`}
   subtitle={parliament || role.institution === 'party' ? undefined : institutionLabels[role.institution]}
   description={parliament ? mpTitle : role.title} note={context}
   query={parliament ? `"${person.name}" Národná rada SR` : searchQuery(person)}

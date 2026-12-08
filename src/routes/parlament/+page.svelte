@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { base } from '$app/paths';
   import { ArrowUpRight } from '@lucide/svelte';
   import CatalogPersonRow from '$lib/components/CatalogPersonRow.svelte';
   import DirectoryFilters from '$lib/components/DirectoryFilters.svelte';
@@ -30,7 +31,7 @@
   <div class="surface mt-5 flex flex-wrap items-baseline gap-x-4 gap-y-2 p-4 text-sm text-muted sm:px-5">
     <a class="inline-link" href={roster.source} rel="noreferrer">Zdroj prehľadu: ParlamentSR.sk <ArrowUpRight size={13} class="inline" aria-hidden="true" /></a>
     <a class="inline-link" href={sources.nationalCouncil} rel="noreferrer">Oficiálny zoznam NR SR <ArrowUpRight size={13} class="inline" aria-hidden="true" /></a>
-    <a class="inline-link" href="/volby/nrsr-2023/">Kandidáti volieb 2023</a>
+    <a class="inline-link" href={`${base}/volby/nrsr-2023/`}>Kandidáti volieb 2023</a>
   </div>
   <div class="mt-6"><DirectoryFilters bind:query bind:first={group} placeholder="Meno, priezvisko alebo klub" firstSelect={groupSelect} /></div>
   <p class="mt-5 mb-3 text-sm text-muted" aria-live="polite">Počet osôb: <strong class="text-base-content">{filtered.length}</strong> z {roster.members.length} · zoradené podľa priezviska</p>
