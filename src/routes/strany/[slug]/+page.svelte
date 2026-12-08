@@ -2,6 +2,7 @@
   import { base } from '$app/paths';
   import { ArrowLeft, BadgeCheck } from '@lucide/svelte';
   import CatalogPersonRow from '$lib/components/CatalogPersonRow.svelte';
+  import PartyCandidates from '$lib/components/PartyCandidates.svelte';
   import SourceLink from '$lib/components/SourceLink.svelte';
   import { formatDate, partyTypes, relationshipLabels } from '$lib/catalog';
   import type { PageProps } from './$types';
@@ -27,6 +28,7 @@
   </header>
 
   <div class="mt-6 grid items-start gap-5 lg:grid-cols-[minmax(0,1.8fr)_minmax(0,1fr)]">
+    <div class="min-w-0">
     <section class="surface min-w-0 overflow-hidden" aria-labelledby="osoby">
       <div class="p-5 sm:p-6">
         <h2 class="section-title" id="osoby">Osoby doložené v katalógu</h2>
@@ -42,6 +44,8 @@
         <p class="border-t border-line p-5 text-sm text-muted sm:px-6">V katalógu zatiaľ nie je doložená žiadna osoba pre tento subjekt.</p>
       {/if}
     </section>
+    <PartyCandidates lists={data.candidateLists} />
+    </div>
 
     <div class="grid gap-5">
       <section class="surface p-5 sm:p-6" aria-labelledby="register">
