@@ -1,0 +1,907 @@
+{
+  "checked": "2026-12-08",
+  "source": "https://parlamentsr.sk/poslanci",
+  "corroboration": "https://sk.wikipedia.org/w/index.php?oldid=8398819",
+  "members": [
+    {
+      "id": 1180,
+      "first": "Martina",
+      "last": "Bajo Holečková",
+      "group": "SaS"
+    },
+    {
+      "id": 871,
+      "first": "Vladimír",
+      "last": "Baláž",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1207,
+      "first": "Michal",
+      "last": "Bartek",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 233,
+      "first": "Jaroslav",
+      "last": "Baška",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1187,
+      "first": "Branislav",
+      "last": "Becík",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1119,
+      "first": "Irena",
+      "last": "Bihariová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 976,
+      "first": "Jana",
+      "last": "Bittó Cigániková",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 997,
+      "first": "Ján",
+      "last": "Blcháč",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1144,
+      "first": "Lukáš",
+      "last": "Bužo",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1195,
+      "first": "Jozef",
+      "last": "Cech",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1179,
+      "first": "Marián",
+      "last": "Čaučík",
+      "group": "KDH"
+    },
+    {
+      "id": 1160,
+      "first": "Marcela",
+      "last": "Čavojová",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1203,
+      "first": "Miroslav",
+      "last": "Čellár",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 929,
+      "first": "Andrej",
+      "last": "Danko",
+      "group": "SNS"
+    },
+    {
+      "id": 1140,
+      "first": "Dávid",
+      "last": "Dej",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1216,
+      "first": "Dávid",
+      "last": "Demečko",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 779,
+      "first": "Ondrej",
+      "last": "Dostál",
+      "group": "SaS"
+    },
+    {
+      "id": 1133,
+      "first": "Martin",
+      "last": "Dubéci",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1213,
+      "first": "Richard",
+      "last": "Dubovický",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1221,
+      "first": "Igor",
+      "last": "Dušenka",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1123,
+      "first": "Oskar",
+      "last": "Dvořák",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1172,
+      "first": "Richard",
+      "last": "Eliáš",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 36,
+      "first": "Vladimír",
+      "last": "Faič",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 931,
+      "first": "Karol",
+      "last": "Farkašovský",
+      "group": "SNS"
+    },
+    {
+      "id": 1008,
+      "first": "Ján",
+      "last": "Ferenčák",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 966,
+      "first": "Karol",
+      "last": "Galek",
+      "group": "SaS"
+    },
+    {
+      "id": 656,
+      "first": "Dušan",
+      "last": "Galis",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 785,
+      "first": "Ľubomír",
+      "last": "Galko",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 1198,
+      "first": "Milan",
+      "last": "Garaj",
+      "group": "SNS"
+    },
+    {
+      "id": 1154,
+      "first": "Tibor",
+      "last": "Gašpar",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 892,
+      "first": "Štefan",
+      "last": "Gašparovič",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1126,
+      "first": "Tina",
+      "last": "Gažovičová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1214,
+      "first": "Richard",
+      "last": "Glück",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 738,
+      "first": "Pavol",
+      "last": "Goga",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1222,
+      "first": "Gréta",
+      "last": "Gregorová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 910,
+      "first": "Gábor",
+      "last": "Grendel",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 971,
+      "first": "Branislav",
+      "last": "Gröhling",
+      "group": "SaS"
+    },
+    {
+      "id": 1009,
+      "first": "Jozef",
+      "last": "Habánik",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 874,
+      "first": "Augustín",
+      "last": "Hambálek",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1129,
+      "first": "Jana",
+      "last": "Hanuliaková",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1142,
+      "first": "Ján",
+      "last": "Hargaš",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1192,
+      "first": "Ivan",
+      "last": "Hazucha",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 859,
+      "first": "Alojz",
+      "last": "Hlina",
+      "group": "SaS"
+    },
+    {
+      "id": 1183,
+      "first": "Ján",
+      "last": "Horecký",
+      "group": "KDH"
+    },
+    {
+      "id": 1219,
+      "first": "Ján",
+      "last": "Horváth",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1202,
+      "first": "Ján",
+      "last": "Hrubý",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1188,
+      "first": "Július",
+      "last": "Jakab",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1169,
+      "first": "Karol",
+      "last": "Janas",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 961,
+      "first": "Igor",
+      "last": "Janckulík",
+      "group": "KDH"
+    },
+    {
+      "id": 61,
+      "first": "Dušan",
+      "last": "Jarjabek",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1121,
+      "first": "Zora",
+      "last": "Jaurová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 891,
+      "first": "Jozef",
+      "last": "Ježík",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1128,
+      "first": "Beáta",
+      "last": "Jurík",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1218,
+      "first": "Jozef",
+      "last": "Kačmár",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1170,
+      "first": "Peter",
+      "last": "Kalivoda",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1205,
+      "first": "Michal",
+      "last": "Kapuš",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1158,
+      "first": "Daniel",
+      "last": "Karas",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 873,
+      "first": "Marián",
+      "last": "Kéry",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1125,
+      "first": "Štefan",
+      "last": "Kišš",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1139,
+      "first": "Dana",
+      "last": "Kleinert",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1224,
+      "first": "Monika",
+      "last": "Kolejáková",
+      "group": "KDH"
+    },
+    {
+      "id": 1025,
+      "first": "Mária",
+      "last": "Kolíková",
+      "group": "SaS"
+    },
+    {
+      "id": 1124,
+      "first": "Ingrid",
+      "last": "Kosová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1151,
+      "first": "Peter",
+      "last": "Kotlár",
+      "group": "SNS"
+    },
+    {
+      "id": 1227,
+      "first": "Milan",
+      "last": "Kováč",
+      "group": "SNS"
+    },
+    {
+      "id": 907,
+      "first": "Marek",
+      "last": "Krajčí",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1210,
+      "first": "Dagmar",
+      "last": "Kramplová",
+      "group": "SNS"
+    },
+    {
+      "id": 1190,
+      "first": "Rastislav",
+      "last": "Krátky",
+      "group": "KDH"
+    },
+    {
+      "id": 1032,
+      "first": "Juraj",
+      "last": "Krúpa",
+      "group": "SaS"
+    },
+    {
+      "id": 668,
+      "first": "Stanislav",
+      "last": "Kubánek",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 671,
+      "first": "Ján",
+      "last": "Kvorka",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1189,
+      "first": "Marek",
+      "last": "Lackovič",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1081,
+      "first": "Ľubica",
+      "last": "Laššáková",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1037,
+      "first": "Vladimír",
+      "last": "Ledecký",
+      "group": "SaS"
+    },
+    {
+      "id": 1200,
+      "first": "Boleslav",
+      "last": "Lešo",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1199,
+      "first": "Adam",
+      "last": "Lučanský",
+      "group": "SNS"
+    },
+    {
+      "id": 733,
+      "first": "Michal",
+      "last": "Lukša",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1152,
+      "first": "Pavel",
+      "last": "Ľupták",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 1134,
+      "first": "Darina",
+      "last": "Luščíková",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1223,
+      "first": "Vladimír",
+      "last": "Macášek",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1211,
+      "first": "Zdenka",
+      "last": "Mačicová",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1184,
+      "first": "František",
+      "last": "Majerský",
+      "group": "KDH"
+    },
+    {
+      "id": 1178,
+      "first": "Milan",
+      "last": "Majerský",
+      "group": "KDH"
+    },
+    {
+      "id": 1173,
+      "first": "Roman",
+      "last": "Malatinec",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 1042,
+      "first": "Vladimíra",
+      "last": "Marcinková",
+      "group": "SaS"
+    },
+    {
+      "id": 1159,
+      "first": "Zuzana",
+      "last": "Matejičková",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 808,
+      "first": "Igor",
+      "last": "Matovič",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1156,
+      "first": "Ján",
+      "last": "Mažgút",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1204,
+      "first": "Jaroslav",
+      "last": "Mego",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1130,
+      "first": "Zuzana",
+      "last": "Mesterová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1149,
+      "first": "Roman",
+      "last": "Michelko",
+      "group": "SNS"
+    },
+    {
+      "id": 92,
+      "first": "František",
+      "last": "Mikloško",
+      "group": "KDH"
+    },
+    {
+      "id": 1046,
+      "first": "Roman",
+      "last": "Mikulec",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 322,
+      "first": "Dušan",
+      "last": "Muňko",
+      "group": "SNS"
+    },
+    {
+      "id": 899,
+      "first": "Peter",
+      "last": "Náhlik",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1212,
+      "first": "Natália",
+      "last": "Nash",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1196,
+      "first": "Alena",
+      "last": "Nováková",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1225,
+      "first": "Gabriel",
+      "last": "Paľa",
+      "group": "KDH"
+    },
+    {
+      "id": 962,
+      "first": "Simona",
+      "last": "Petrík",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 900,
+      "first": "František",
+      "last": "Petro",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1116,
+      "first": "Lucia",
+      "last": "Plaváková",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1194,
+      "first": "Zuzana",
+      "last": "Plevíková",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 685,
+      "first": "Ján",
+      "last": "Podmanický",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1088,
+      "first": "Peter",
+      "last": "Pollák",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1054,
+      "first": "Jozef",
+      "last": "Pročko",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1131,
+      "first": "Ondrej",
+      "last": "Prostredník",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 879,
+      "first": "Róbert",
+      "last": "Puci",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1208,
+      "first": "Paula",
+      "last": "Puškárová",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 761,
+      "first": "Richard",
+      "last": "Raši",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 905,
+      "first": "Veronika",
+      "last": "Remišová",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 689,
+      "first": "Ján",
+      "last": "Richter",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1120,
+      "first": "Michal",
+      "last": "Sabo",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 762,
+      "first": "Marián",
+      "last": "Saloň",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1163,
+      "first": "Justín",
+      "last": "Sedlák",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1191,
+      "first": "Andrej",
+      "last": "Sitkár",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1197,
+      "first": "Peter",
+      "last": "Slyško",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1206,
+      "first": "Peter",
+      "last": "Sokol",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1117,
+      "first": "Jaroslav",
+      "last": "Spišiak",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1182,
+      "first": "Peter",
+      "last": "Stachura",
+      "group": "KDH"
+    },
+    {
+      "id": 1118,
+      "first": "Tamara",
+      "last": "Stohlová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1058,
+      "first": "Anton",
+      "last": "Stredák",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1161,
+      "first": "Michal",
+      "last": "Stuška",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1087,
+      "first": "Zdenko",
+      "last": "Svoboda",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1217,
+      "first": "Andrea",
+      "last": "Szabóová",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1147,
+      "first": "Tomáš",
+      "last": "Szalay",
+      "group": "SaS"
+    },
+    {
+      "id": 1150,
+      "first": "Ivan",
+      "last": "Ševčík",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 1114,
+      "first": "Michal",
+      "last": "Šimečka",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1177,
+      "first": "Igor",
+      "last": "Šimko",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1065,
+      "first": "Michal",
+      "last": "Šipoš",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 1146,
+      "first": "Anežka",
+      "last": "Škopová",
+      "group": "SLOVENSKO-ZA ĽUDÍ"
+    },
+    {
+      "id": 862,
+      "first": "Branislav",
+      "last": "Škripek",
+      "group": "KDH"
+    },
+    {
+      "id": 1143,
+      "first": "Veronika",
+      "last": "Šrobová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1127,
+      "first": "Ivan",
+      "last": "Štefunko",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1132,
+      "first": "Zuzana",
+      "last": "Števulová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 769,
+      "first": "Peter",
+      "last": "Šuca",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1145,
+      "first": "Viliam",
+      "last": "Tankó",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 930,
+      "first": "Dušan",
+      "last": "Tittel",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1115,
+      "first": "Michal",
+      "last": "Truban",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1186,
+      "first": "Andrea",
+      "last": "Turčanová",
+      "group": "KDH"
+    },
+    {
+      "id": 1075,
+      "first": "Tomáš",
+      "last": "Valášek",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 1193,
+      "first": "Igor",
+      "last": "Válek",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 705,
+      "first": "Jozef",
+      "last": "Valocký",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1135,
+      "first": "Branislav",
+      "last": "Vančo",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 861,
+      "first": "Richard",
+      "last": "Vašečka",
+      "group": "Nezaradený"
+    },
+    {
+      "id": 293,
+      "first": "Ľubomír",
+      "last": "Vážny",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 1141,
+      "first": "Veronika",
+      "last": "Veslárová",
+      "group": "PROGRESÍVNE SLOVENSKO"
+    },
+    {
+      "id": 991,
+      "first": "Marián",
+      "last": "Viskupič",
+      "group": "SaS"
+    },
+    {
+      "id": 1176,
+      "first": "Erik",
+      "last": "Vlček",
+      "group": "HLAS-SD"
+    },
+    {
+      "id": 1019,
+      "first": "Viliam",
+      "last": "Zahorčák",
+      "group": "SMER-SD"
+    },
+    {
+      "id": 691,
+      "first": "Peter",
+      "last": "Žiga",
+      "group": "HLAS-SD"
+    }
+  ]
+}

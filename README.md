@@ -1,0 +1,35 @@
+# Kto je kto v politike
+
+Slovak-language, source-based catalog of active Slovak political parties and documented public figures. Built with npm, TypeScript, SvelteKit, Tailwind CSS and daisyUI. The site does not use a database, analytics, or an AI API.
+
+## Run locally
+
+Requires Node.js 22.12+ and npm.
+
+```sh
+npm ci
+npm run dev
+npm run check
+npm test
+npm run build
+npm run preview
+```
+
+Deploy the generated `build/` directory to a static host that serves `index.html` from directory URLs. The site expects to be served at the root of its host. No API key is needed. To enable the corrections contact, copy `.env.example` to `.env`, set `VITE_CORRECTIONS_URL` to a public HTTPS or `mailto:` URL, and rebuild. Without it, the site provides a corrections template without suggesting the message has been sent.
+
+## Coverage and updates
+
+- The initial snapshot in [`src/lib/data/catalog.json`](src/lib/data/catalog.json) was checked on **8 December 2026**. It covers the 53 entries returned by the Ministry of Interior registry’s **Aktívne** filter across three pages, plus 75 distinct profiles from the Slovak government list, the European Parliament’s list for Slovakia, and documented party chairs in the registry. Some parties have no documented person in the catalog.
+- The 2023 election results represent mandates originally allocated to electoral lists, **not** the current composition of the National Council. The joint electoral list’s mandates are shown as coalition mandates, not assigned to a partner. Exhaustive party membership and a roster of current regional or municipal officeholders are out of scope.
+- Review and refresh the snapshot against the sources in the public `/metodika/` page. For the registry, select **Hľadať podľa stavu → Aktívne**, review every results page, and use each official record for details. Keep party IDs and existing profile slugs stable on name changes. Do not copy addresses or private contact information from registry records.
+- Cite the source and record its actual check date for each role or relationship. Use `from`/`until` only when supported at day precision. Keep membership, leadership, electoral candidacy, national-party attribution by the EP, and parliamentary group separate. Do not infer independence from a missing party link or from being non-attached in parliament.
+- Run `npm run validate:data` after editing and review the diff before publishing. The production build validates references, duplicate slugs, citation fields, and dates before generating every profile page. It does not retrieve or automatically verify the underlying claims.
+
+## Election candidates and sitting MPs
+
+- `/volby/` searches candidate entries by election, name, nomination and, where applicable, race and area. The snapshot contains **2,722** NR SR 2023 entries, **308** EP 2024 entries, **2,528** VÚC 2026 entries and **46,744** municipal 2026 entries. These are counts of candidacies, not distinct people. They include unsuccessful candidates and known withdrawals, including all 15 registered candidates from EP list 7, which the Ministry marked as withdrawn. Regional and municipal listings are registration records without election outcomes.
+- `/parlament/` lists **150** active members from the source snapshot checked on **8 December 2026**, with official profile links. The roster and club labels come from the independent [ParlamentSR.sk](https://parlamentsr.sk/poslanci) directory. The official roster could not be retrieved directly. A cross-check against the older [9th-term list revision](https://sk.wikipedia.org/w/index.php?oldid=8398819) matched 149 names and IDs; the newer source shows Milan Garaj where the older list shows Tomáš Taraba. Treat the independent roster as a dated snapshot, not an official live feed.
+- To regenerate, prepare a local input directory outside the repo with the two national results spreadsheets as `NR23-results.xlsx` and `EP24-results.xlsx`, the ballot PDFs under `nr-pdfs/` and `ep-pdfs/` with their original filenames, the four 2026 workbooks with their original filenames, and the separately reviewed public ParliamentSR roster export as `public-mps.json`. Source locations and workbook names are in [`src/lib/elections.ts`](src/lib/elections.ts). Run `npm run import:elections -- <input-directory> <YYYY-MM-DD>`; inspect differences and verify roster changes against published sources before deploying. Only the displayed election and public roster fields are retained in the output, not raw files, candidate ages or personal contact details.
+- The production build validates data references and summaries. Candidate data is fetched only for the selected election; the municipal dataset is about 2 MB uncompressed, so enable HTTP compression on the static host.
+
+Profile pages offer Google search with a best-effort `pws=0` parameter and a copyable query for use in a manually opened private window. A link cannot enable incognito or reliably disable personalization. The AI prompt is copied locally; it requests a source-based summary but cannot guarantee the chatbot’s accuracy or neutrality.

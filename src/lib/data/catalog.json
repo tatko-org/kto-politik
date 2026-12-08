@@ -1,0 +1,3205 @@
+{
+  "parties": [
+    {
+      "id": "201296",
+      "slug": "alternativa-pre-slovensko",
+      "name": "Alternatíva pre Slovensko",
+      "abbreviation": "ApS",
+      "type": "party",
+      "registeredOn": "2011-10-18",
+      "registry": {
+        "title": "Výpis z registra · Alternatíva pre Slovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201296",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153006",
+      "slug": "bratia-slovenska",
+      "name": "Bratia Slovenska",
+      "type": "party",
+      "registeredOn": "1991-01-14",
+      "registry": {
+        "title": "Výpis z registra · Bratia Slovenska",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153006",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "219453",
+      "slug": "demokrati",
+      "name": "Demokrati",
+      "type": "party",
+      "registeredOn": "2018-01-25",
+      "registry": {
+        "title": "Výpis z registra · Demokrati",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=219453",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "152952",
+      "slug": "demokrati-slovenska",
+      "name": "Demokrati Slovenska",
+      "abbreviation": "strana nemá zaregistrovanú skratku",
+      "type": "party",
+      "registeredOn": "2005-05-23",
+      "registry": {
+        "title": "Výpis z registra · Demokrati Slovenska",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152952",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "208879",
+      "slug": "demokraticka-strana-obcianski-demokrati-slovenska",
+      "name": "Demokratická strana - Občianski demokrati Slovenska",
+      "abbreviation": "DS-ODS",
+      "type": "party",
+      "registeredOn": "2014-08-04",
+      "registry": {
+        "title": "Výpis z registra · Demokratická strana - Občianski demokrati Slovenska",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208879",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "152953",
+      "slug": "domov-narodna-strana",
+      "name": "DOMOV národná strana",
+      "abbreviation": "DOMOV-NS",
+      "type": "party",
+      "registeredOn": "2005-07-01",
+      "registry": {
+        "title": "Výpis z registra · DOMOV národná strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152953",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "302089",
+      "slug": "dunaj",
+      "name": "Dunaj",
+      "type": "party",
+      "registeredOn": "2025-11-17",
+      "registry": {
+        "title": "Výpis z registra · Dunaj",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302089",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "227017",
+      "slug": "hlas-socialna-demokracia",
+      "name": "HLAS - sociálna demokracia",
+      "type": "party",
+      "registeredOn": "2020-09-11",
+      "registry": {
+        "title": "Výpis z registra · HLAS - sociálna demokracia",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=227017",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 27,
+        "ballotLabel": "HLAS - SD",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "201471",
+      "slug": "hnutie-slovensko",
+      "name": "Hnutie SLOVENSKO",
+      "abbreviation": "SLOVENSKO",
+      "type": "movement",
+      "registeredOn": "2011-11-11",
+      "registry": {
+        "title": "Výpis z registra · Hnutie SLOVENSKO",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201471",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228467",
+      "slug": "jednota-slovanov",
+      "name": "Jednota Slovanov",
+      "type": "party",
+      "registeredOn": "2023-05-17",
+      "registry": {
+        "title": "Výpis z registra · Jednota Slovanov",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228467",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "152973",
+      "slug": "kdh-krestanskodemokraticke-hnutie",
+      "name": "KDH - Kresťanskodemokratické hnutie",
+      "abbreviation": "KDH",
+      "type": "movement",
+      "registeredOn": "1990-02-23",
+      "registry": {
+        "title": "Výpis z registra · KDH - Kresťanskodemokratické hnutie",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152973",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 12,
+        "ballotLabel": "KDH",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "153013",
+      "slug": "komunisticka-strana-slovenska",
+      "name": "Komunistická strana Slovenska",
+      "abbreviation": "KSS",
+      "type": "party",
+      "registeredOn": "1991-03-19",
+      "registry": {
+        "title": "Výpis z registra · Komunistická strana Slovenska",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153013",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153164",
+      "slug": "konzervativci-krestanska-unia",
+      "name": "Konzervatívci - Kresťanská únia",
+      "abbreviation": "Konzervatívci",
+      "type": "party",
+      "registeredOn": "1998-08-27",
+      "registry": {
+        "title": "Výpis z registra · Konzervatívci - Kresťanská únia",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153164",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228423",
+      "slug": "kosicka-strana",
+      "name": "Košická strana",
+      "type": "party",
+      "registeredOn": "2023-01-19",
+      "registry": {
+        "title": "Výpis z registra · Košická strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228423",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153101",
+      "slug": "kotlebovci-ludova-strana-nase-slovensko",
+      "name": "Kotlebovci - Ľudová strana Naše Slovensko",
+      "abbreviation": "ĽS Naše Slovensko",
+      "type": "party",
+      "registeredOn": "2000-10-20",
+      "registry": {
+        "title": "Výpis z registra · Kotlebovci - Ľudová strana Naše Slovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153101",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228472",
+      "slug": "krajina",
+      "name": "KRAJINA",
+      "type": "party",
+      "registeredOn": "2023-06-20",
+      "registry": {
+        "title": "Výpis z registra · KRAJINA",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228472",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "222639",
+      "slug": "madarske-forum",
+      "name": "Maďarské fórum",
+      "type": "party",
+      "registeredOn": "2019-02-28",
+      "registry": {
+        "title": "Výpis z registra · Maďarské fórum",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222639",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "224412",
+      "slug": "magyar-szovetseg-madarska-aliancia",
+      "name": "Magyar Szövetség - Maďarská aliancia",
+      "type": "party",
+      "registeredOn": "2019-10-22",
+      "registry": {
+        "title": "Výpis z registra · Magyar Szövetség - Maďarská aliancia",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224412",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "210781",
+      "slug": "myslovensko",
+      "name": "MySlovensko",
+      "type": "party",
+      "registeredOn": "2015-03-05",
+      "registry": {
+        "title": "Výpis z registra · MySlovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=210781",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "203999",
+      "slug": "nova",
+      "name": "NOVA",
+      "abbreviation": "NOVA",
+      "type": "movement",
+      "registeredOn": "2012-10-25",
+      "registry": {
+        "title": "Výpis z registra · NOVA",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=203999",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153111",
+      "slug": "obcianska-konzervativna-strana",
+      "name": "Občianska konzervatívna strana",
+      "abbreviation": "OKS",
+      "type": "party",
+      "registeredOn": "2001-12-07",
+      "registry": {
+        "title": "Výpis z registra · Občianska konzervatívna strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153111",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "159071",
+      "slug": "piratska-strana-slovensko",
+      "name": "Pirátska strana - Slovensko",
+      "abbreviation": "Piráti",
+      "type": "party",
+      "registeredOn": "2010-09-02",
+      "registry": {
+        "title": "Výpis z registra · Pirátska strana - Slovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=159071",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153197",
+      "slug": "praca-slovenskeho-naroda",
+      "name": "Práca slovenského národa",
+      "abbreviation": "PSN",
+      "type": "party",
+      "registeredOn": "2010-04-06",
+      "registry": {
+        "title": "Výpis z registra · Práca slovenského národa",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153197",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "302087",
+      "slug": "pravo-na-pravdu",
+      "name": "Právo na pravdu",
+      "abbreviation": "PRAVDA",
+      "type": "party",
+      "registeredOn": "2025-11-03",
+      "registry": {
+        "title": "Výpis z registra · Právo na pravdu",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302087",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "218725",
+      "slug": "progresivne-slovensko",
+      "name": "Progresívne Slovensko",
+      "type": "movement",
+      "registeredOn": "2017-11-27",
+      "registry": {
+        "title": "Výpis z registra · Progresívne Slovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=218725",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 32,
+        "ballotLabel": "PS",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "153121",
+      "slug": "republika",
+      "name": "REPUBLIKA",
+      "type": "movement",
+      "registeredOn": "2002-07-12",
+      "registry": {
+        "title": "Výpis z registra · REPUBLIKA",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153121",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153099",
+      "slug": "sdku-ds-slovenska-demokraticka-a-krestanska-unia-demokraticka-strana",
+      "name": "SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "abbreviation": "SDKÚ - DS",
+      "type": "party",
+      "registeredOn": "2000-02-18",
+      "registry": {
+        "title": "Výpis z registra · SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153099",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153180",
+      "slug": "sloboda-a-solidarita",
+      "name": "Sloboda a Solidarita",
+      "abbreviation": "SaS",
+      "type": "party",
+      "registeredOn": "2009-02-27",
+      "registry": {
+        "title": "Výpis z registra · Sloboda a Solidarita",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153180",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 11,
+        "ballotLabel": "SaS",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "152976",
+      "slug": "slovenska-narodna-strana",
+      "name": "Slovenská národná strana",
+      "abbreviation": "SNS",
+      "type": "party",
+      "registeredOn": "1990-03-07",
+      "registry": {
+        "title": "Výpis z registra · Slovenská národná strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152976",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 10,
+        "ballotLabel": "SNS",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "223281",
+      "slug": "slovenske-hnutie-obrody",
+      "name": "Slovenské Hnutie Obrody",
+      "type": "movement",
+      "registeredOn": "2019-05-15",
+      "registry": {
+        "title": "Výpis z registra · Slovenské Hnutie Obrody",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223281",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153159",
+      "slug": "slovexit",
+      "name": "SLOVEXIT",
+      "abbreviation": "SLOVEXIT",
+      "type": "party",
+      "registeredOn": "1995-03-07",
+      "registry": {
+        "title": "Výpis z registra · SLOVEXIT",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153159",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "200623",
+      "slug": "sme-rodina-a-sulikovci",
+      "name": "SME RODINA A SULÍKOVCI",
+      "type": "movement",
+      "registeredOn": "2011-07-06",
+      "registry": {
+        "title": "Výpis z registra · SME RODINA A SULÍKOVCI",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=200623",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153097",
+      "slug": "smer-socialna-demokracia",
+      "name": "SMER - sociálna demokracia",
+      "abbreviation": "SMER - SD",
+      "type": "party",
+      "registeredOn": "1999-11-08",
+      "registry": {
+        "title": "Výpis z registra · SMER - sociálna demokracia",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153097",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      },
+      "mandates2023": {
+        "seats": 42,
+        "ballotLabel": "SMER - SD",
+        "source": {
+          "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+          "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+          "publisher": "Štatistický úrad SR",
+          "checked": "2026-12-08"
+        }
+      }
+    },
+    {
+      "id": "224262",
+      "slug": "socialisti-sk",
+      "name": "Socialisti.sk",
+      "type": "movement",
+      "registeredOn": "2019-10-08",
+      "registry": {
+        "title": "Výpis z registra · Socialisti.sk",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224262",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228392",
+      "slug": "som-slovensko-strana-obci-a-miest",
+      "name": "SOM SLOVENSKO - Strana obcí a miest",
+      "abbreviation": "SOM SLOVENSKO",
+      "type": "party",
+      "registeredOn": "2022-08-10",
+      "registry": {
+        "title": "Výpis z registra · SOM SLOVENSKO - Strana obcí a miest",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228392",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228473",
+      "slug": "spajame-obcanov-slovenska-sosk",
+      "name": "Spájame Občanov Slovenska - SOSK",
+      "abbreviation": "SOSK",
+      "type": "party",
+      "registeredOn": "2023-06-26",
+      "registry": {
+        "title": "Výpis z registra · Spájame Občanov Slovenska - SOSK",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228473",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153080",
+      "slug": "spolocne-obcania-slovenska",
+      "name": "SPOLOČNE OBČANIA SLOVENSKA",
+      "abbreviation": "SPOLOČNE OBČANIA SLOVENSKA",
+      "type": "party",
+      "registeredOn": "1998-02-16",
+      "registry": {
+        "title": "Výpis z registra · SPOLOČNE OBČANIA SLOVENSKA",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153080",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "303020",
+      "slug": "spolocny-ciel",
+      "name": "Spoločný Cieľ",
+      "type": "movement",
+      "registeredOn": "2026-08-17",
+      "registry": {
+        "title": "Výpis z registra · Spoločný Cieľ",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=303020",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "201622",
+      "slug": "spravodlivost",
+      "name": "SPRAVODLIVOSŤ",
+      "type": "party",
+      "registeredOn": "2011-12-06",
+      "registry": {
+        "title": "Výpis z registra · SPRAVODLIVOSŤ",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201622",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153188",
+      "slug": "starostovia-a-nezavisli-kandidati",
+      "name": "STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+      "type": "party",
+      "registeredOn": "2009-09-22",
+      "registry": {
+        "title": "Výpis z registra · STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153188",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153184",
+      "slug": "strana-romskej-koalicie-srk",
+      "name": "Strana rómskej koalície - SRK",
+      "abbreviation": "SRK",
+      "type": "party",
+      "registeredOn": "2009-06-19",
+      "registry": {
+        "title": "Výpis z registra · Strana rómskej koalície - SRK",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153184",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "208014",
+      "slug": "strana-vidieka",
+      "name": "STRANA VIDIEKA",
+      "abbreviation": "SV",
+      "type": "party",
+      "registeredOn": "2014-03-05",
+      "registry": {
+        "title": "Výpis z registra · STRANA VIDIEKA",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208014",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228341",
+      "slug": "team-bratislava",
+      "name": "Team Bratislava",
+      "type": "party",
+      "registeredOn": "2022-04-29",
+      "registry": {
+        "title": "Výpis z registra · Team Bratislava",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228341",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153175",
+      "slug": "tim-kosice",
+      "name": "TÍM KOŠICE",
+      "abbreviation": "strana nemá zaregistrovanú skratku názvu",
+      "type": "party",
+      "registeredOn": "2008-02-19",
+      "registry": {
+        "title": "Výpis z registra · TÍM KOŠICE",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153175",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228363",
+      "slug": "tim-kraj-nitra-zdruzenie-kandidatov-nitrianskeho-kraja",
+      "name": "Tím Kraj Nitra - Združenie kandidátov Nitrianskeho kraja",
+      "abbreviation": "Tím Kraj Nitra",
+      "type": "party",
+      "registeredOn": "2022-07-21",
+      "registry": {
+        "title": "Výpis z registra · Tím Kraj Nitra - Združenie kandidátov Nitrianskeho kraja",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228363",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "208906",
+      "slug": "tim-ruzinov",
+      "name": "TÍM RUŽINOV",
+      "type": "party",
+      "registeredOn": "2014-08-06",
+      "registry": {
+        "title": "Výpis z registra · TÍM RUŽINOV",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208906",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "222454",
+      "slug": "trnava-pre-kazdeho",
+      "name": "Trnava pre každého",
+      "abbreviation": "TPK",
+      "type": "movement",
+      "registeredOn": "2019-01-24",
+      "registry": {
+        "title": "Výpis z registra · Trnava pre každého",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222454",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153133",
+      "slug": "usvit",
+      "name": "ÚSVIT",
+      "abbreviation": "ÚSVIT",
+      "type": "party",
+      "registeredOn": "2005-05-25",
+      "registry": {
+        "title": "Výpis z registra · ÚSVIT",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153133",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "208945",
+      "slug": "vlastenecky-blok",
+      "name": "Vlastenecký blok",
+      "abbreviation": "VLASTENCI SK",
+      "type": "movement",
+      "registeredOn": "2014-08-13",
+      "registry": {
+        "title": "Výpis z registra · Vlastenecký blok",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208945",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "228531",
+      "slug": "volt-slovensko",
+      "name": "Volt Slovensko",
+      "abbreviation": "Volt SK",
+      "type": "party",
+      "registeredOn": "2024-02-12",
+      "registry": {
+        "title": "Výpis z registra · Volt Slovensko",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228531",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "223985",
+      "slug": "za-ludi",
+      "name": "ZA ĽUDÍ",
+      "type": "party",
+      "registeredOn": "2019-09-02",
+      "registry": {
+        "title": "Výpis z registra · ZA ĽUDÍ",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223985",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "153102",
+      "slug": "zmena-zdola-demokraticka-unia-slovenska",
+      "name": "Zmena zdola, Demokratická únia Slovenska",
+      "abbreviation": "Zmena zdola, DÚ",
+      "type": "party",
+      "registeredOn": "2000-09-07",
+      "registry": {
+        "title": "Výpis z registra · Zmena zdola, Demokratická únia Slovenska",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153102",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    },
+    {
+      "id": "222528",
+      "slug": "zivot-narodna-strana",
+      "name": "ŽIVOT - národná strana",
+      "abbreviation": "ŽIVOT",
+      "type": "party",
+      "registeredOn": "2019-02-04",
+      "registry": {
+        "title": "Výpis z registra · ŽIVOT - národná strana",
+        "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222528",
+        "publisher": "Ministerstvo vnútra SR",
+        "checked": "2026-12-08"
+      }
+    }
+  ],
+  "people": [
+    {
+      "slug": "robert-fico",
+      "name": "Robert Fico",
+      "sortName": "Fico Robert Fico",
+      "roles": [
+        {
+          "title": "Predseda vlády SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "title": "Predseda · SMER - sociálna demokracia",
+          "institution": "party",
+          "from": "1999-11-08",
+          "source": {
+            "title": "Výpis z registra · SMER - sociálna demokracia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153097",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153097",
+          "from": "1999-11-08",
+          "source": {
+            "title": "Výpis z registra · SMER - sociálna demokracia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153097",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "robert-kalinak",
+      "name": "Robert Kaliňák",
+      "sortName": "Kaliňák Robert Kaliňák",
+      "roles": [
+        {
+          "title": "Podpredseda vlády a minister obrany SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "denisa-sakova",
+      "name": "Denisa Saková",
+      "sortName": "Saková Denisa Saková",
+      "roles": [
+        {
+          "title": "Podpredsedníčka vlády a ministerka hospodárstva SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "tomas-taraba",
+      "name": "Tomáš Taraba",
+      "sortName": "Taraba Tomáš Taraba",
+      "roles": [
+        {
+          "title": "Podpredseda vlády a minister životného prostredia SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "tomas-drucker",
+      "name": "Tomáš Drucker",
+      "sortName": "Drucker Tomáš Drucker",
+      "roles": [
+        {
+          "title": "Poverený riadením Úradu podpredsedu vlády SR pre plán obnovy a znalostnú ekonomiku",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "title": "Minister školstva, výskumu, vývoja a mládeže SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "ladislav-kamenicky",
+      "name": "Ladislav Kamenický",
+      "sortName": "Kamenický Ladislav Kamenický",
+      "roles": [
+        {
+          "title": "Minister financií SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "jozef-raz",
+      "name": "Jozef Ráž",
+      "sortName": "Ráž Jozef Ráž",
+      "roles": [
+        {
+          "title": "Minister dopravy SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "richard-takac",
+      "name": "Richard Takáč",
+      "sortName": "Takáč Richard Takáč",
+      "roles": [
+        {
+          "title": "Minister pôdohospodárstva a rozvoja vidieka SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "samuel-migal",
+      "name": "Samuel Migaľ",
+      "sortName": "Migaľ Samuel Migaľ",
+      "roles": [
+        {
+          "title": "Minister investícií, regionálneho rozvoja a informatizácie SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "matus-sutaj-estok",
+      "name": "Matúš Šutaj Eštok",
+      "sortName": "Eštok Matúš Šutaj Eštok",
+      "roles": [
+        {
+          "title": "Minister vnútra SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "title": "Predseda · HLAS - sociálna demokracia",
+          "institution": "party",
+          "from": "2024-06-14",
+          "source": {
+            "title": "Výpis z registra · HLAS - sociálna demokracia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=227017",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "227017",
+          "from": "2024-06-14",
+          "source": {
+            "title": "Výpis z registra · HLAS - sociálna demokracia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=227017",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "boris-susko",
+      "name": "Boris Susko",
+      "sortName": "Susko Boris Susko",
+      "roles": [
+        {
+          "title": "Minister spravodlivosti SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "juraj-blanar",
+      "name": "Juraj Blanár",
+      "sortName": "Blanár Juraj Blanár",
+      "roles": [
+        {
+          "title": "Minister zahraničných vecí a európskych záležitostí SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "erik-tomas",
+      "name": "Erik Tomáš",
+      "sortName": "Tomáš Erik Tomáš",
+      "roles": [
+        {
+          "title": "Minister práce, sociálnych vecí a rodiny SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "martina-simkovicova",
+      "name": "Martina Šimkovičová",
+      "sortName": "Šimkovičová Martina Šimkovičová",
+      "roles": [
+        {
+          "title": "Ministerka kultúry SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "kamil-sasko",
+      "name": "Kamil Šaško",
+      "sortName": "Šaško Kamil Šaško",
+      "roles": [
+        {
+          "title": "Minister zdravotníctva SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "slug": "rudolf-huliak",
+      "name": "Rudolf Huliak",
+      "sortName": "Huliak Rudolf Huliak",
+      "roles": [
+        {
+          "title": "Minister cestovného ruchu a športu SR",
+          "institution": "government",
+          "source": {
+            "title": "Členovia vlády SR",
+            "url": "https://www.vlada.gov.sk/vlada-sr/clenovia-vlady/",
+            "publisher": "Úrad vlády SR",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "title": "Predseda · STRANA VIDIEKA",
+          "institution": "party",
+          "from": "2024-09-05",
+          "source": {
+            "title": "Výpis z registra · STRANA VIDIEKA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208014",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "208014",
+          "from": "2024-09-05",
+          "source": {
+            "title": "Výpis z registra · STRANA VIDIEKA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208014",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "monika-benova",
+      "name": "Monika Beňová",
+      "sortName": "Beňová Monika BEŇOVÁ",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Monika Beňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/23868/MONIKA_BENOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "SMER-Sociálna demokracia",
+          "partyId": "153097",
+          "source": {
+            "title": "Profil v Európskom parlamente · Monika Beňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/23868/MONIKA_BENOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Monika Beňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/23868/MONIKA_BENOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lubos-blaha",
+      "name": "Ľuboš Blaha",
+      "sortName": "Blaha Ľuboš BLAHA",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľuboš Blaha",
+            "url": "https://www.europarl.europa.eu/meps/sk/257005/LUBOS_BLAHA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "SMER-Sociálna demokracia",
+          "partyId": "153097",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľuboš Blaha",
+            "url": "https://www.europarl.europa.eu/meps/sk/257005/LUBOS_BLAHA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľuboš Blaha",
+            "url": "https://www.europarl.europa.eu/meps/sk/257005/LUBOS_BLAHA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "veronika-cifrova-ostrihonova",
+      "name": "Veronika Cifrová Ostrihoňová",
+      "sortName": "Cifrová Ostrihoňová Veronika CIFROVÁ OSTRIHOŇOVÁ",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Veronika Cifrová Ostrihoňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257014/VERONIKA_CIFROVA_OSTRIHONOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Veronika Cifrová Ostrihoňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257014/VERONIKA_CIFROVA_OSTRIHONOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Veronika Cifrová Ostrihoňová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257014/VERONIKA_CIFROVA_OSTRIHONOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "martin-hojsik",
+      "name": "Martin Hojsík",
+      "sortName": "Hojsík Martin HOJSÍK",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Martin Hojsík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197770/MARTIN_HOJSIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Martin Hojsík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197770/MARTIN_HOJSIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Martin Hojsík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197770/MARTIN_HOJSIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "erik-kalinak",
+      "name": "Erik Kaliňák",
+      "sortName": "Kaliňák Erik KALIŇÁK",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Erik Kaliňák",
+            "url": "https://www.europarl.europa.eu/meps/sk/257007/ERIK_KALINAK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "SMER-Sociálna demokracia",
+          "partyId": "153097",
+          "source": {
+            "title": "Profil v Európskom parlamente · Erik Kaliňák",
+            "url": "https://www.europarl.europa.eu/meps/sk/257007/ERIK_KALINAK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Erik Kaliňák",
+            "url": "https://www.europarl.europa.eu/meps/sk/257007/ERIK_KALINAK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lubica-karvasova",
+      "name": "Ľubica Karvašová",
+      "sortName": "Karvašová Ľubica KARVAŠOVÁ",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľubica Karvašová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257013/LUBICA_KARVASOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľubica Karvašová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257013/LUBICA_KARVASOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľubica Karvašová",
+            "url": "https://www.europarl.europa.eu/meps/sk/257013/LUBICA_KARVASOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "judita-lassakova",
+      "name": "Judita Laššáková",
+      "sortName": "Laššáková Judita LAŠŠÁKOVÁ",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Judita Laššáková",
+            "url": "https://www.europarl.europa.eu/meps/sk/198373/JUDITA_LASSAKOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "SMER-Sociálna demokracia",
+          "partyId": "153097",
+          "source": {
+            "title": "Profil v Európskom parlamente · Judita Laššáková",
+            "url": "https://www.europarl.europa.eu/meps/sk/198373/JUDITA_LASSAKOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Judita Laššáková",
+            "url": "https://www.europarl.europa.eu/meps/sk/198373/JUDITA_LASSAKOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "miriam-lexmann",
+      "name": "Miriam Lexmann",
+      "sortName": "Lexmann Miriam LEXMANN",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Miriam Lexmann",
+            "url": "https://www.europarl.europa.eu/meps/sk/204336/MIRIAM_LEXMANN/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Kresťanskodemokratické hnutie",
+          "partyId": "152973",
+          "source": {
+            "title": "Profil v Európskom parlamente · Miriam Lexmann",
+            "url": "https://www.europarl.europa.eu/meps/sk/204336/MIRIAM_LEXMANN/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Poslanecký klub Európskej ľudovej strany (Kresťanských demokratov)",
+          "source": {
+            "title": "Profil v Európskom parlamente · Miriam Lexmann",
+            "url": "https://www.europarl.europa.eu/meps/sk/204336/MIRIAM_LEXMANN/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "milan-mazurek",
+      "name": "Milan Mazurek",
+      "sortName": "Mazurek Milan MAZUREK",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Mazurek",
+            "url": "https://www.europarl.europa.eu/meps/sk/249982/MILAN_MAZUREK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Hnutie Republika",
+          "partyId": "153121",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Mazurek",
+            "url": "https://www.europarl.europa.eu/meps/sk/249982/MILAN_MAZUREK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Európa suverénnych národov",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Mazurek",
+            "url": "https://www.europarl.europa.eu/meps/sk/249982/MILAN_MAZUREK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ludovit-odor",
+      "name": "Ľudovít Ódor",
+      "sortName": "Ódor Ľudovít ÓDOR",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľudovít Ódor",
+            "url": "https://www.europarl.europa.eu/meps/sk/257010/LUDOVIT_ODOR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľudovít Ódor",
+            "url": "https://www.europarl.europa.eu/meps/sk/257010/LUDOVIT_ODOR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Ľudovít Ódor",
+            "url": "https://www.europarl.europa.eu/meps/sk/257010/LUDOVIT_ODOR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "branislav-ondrus",
+      "name": "Branislav Ondruš",
+      "sortName": "Ondruš Branislav ONDRUŠ",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Branislav Ondruš",
+            "url": "https://www.europarl.europa.eu/meps/sk/257018/BRANISLAV_ONDRUS/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Hlas – sociálna demokracia",
+          "partyId": "227017",
+          "source": {
+            "title": "Profil v Európskom parlamente · Branislav Ondruš",
+            "url": "https://www.europarl.europa.eu/meps/sk/257018/BRANISLAV_ONDRUS/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Branislav Ondruš",
+            "url": "https://www.europarl.europa.eu/meps/sk/257018/BRANISLAV_ONDRUS/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "katarina-roth-nevedalova",
+      "name": "Katarína Roth Neveďalová",
+      "sortName": "Roth Neveďalová Katarína ROTH NEVEĎALOVÁ",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Katarína Roth Neveďalová",
+            "url": "https://www.europarl.europa.eu/meps/sk/96653/KATARINA_ROTH_NEVEDALOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "SMER-Sociálna demokracia",
+          "partyId": "153097",
+          "source": {
+            "title": "Profil v Európskom parlamente · Katarína Roth Neveďalová",
+            "url": "https://www.europarl.europa.eu/meps/sk/96653/KATARINA_ROTH_NEVEDALOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "Nezaradení poslanci",
+          "source": {
+            "title": "Profil v Európskom parlamente · Katarína Roth Neveďalová",
+            "url": "https://www.europarl.europa.eu/meps/sk/96653/KATARINA_ROTH_NEVEDALOVA/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "milan-uhrik",
+      "name": "Milan Uhrík",
+      "sortName": "Uhrík Milan UHRÍK",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Uhrík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197763/MILAN_UHRIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "title": "Predseda · REPUBLIKA",
+          "institution": "party",
+          "from": "2021-03-09",
+          "source": {
+            "title": "Výpis z registra · REPUBLIKA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153121",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Hnutie Republika",
+          "partyId": "153121",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Uhrík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197763/MILAN_UHRIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Európa suverénnych národov",
+          "source": {
+            "title": "Profil v Európskom parlamente · Milan Uhrík",
+            "url": "https://www.europarl.europa.eu/meps/sk/197763/MILAN_UHRIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153121",
+          "from": "2021-03-09",
+          "source": {
+            "title": "Výpis z registra · REPUBLIKA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153121",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "michal-wiezik",
+      "name": "Michal Wiezik",
+      "sortName": "Wiezik Michal WIEZIK",
+      "roles": [
+        {
+          "title": "Poslanec Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Michal Wiezik",
+            "url": "https://www.europarl.europa.eu/meps/sk/197769/MICHAL_WIEZIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Michal Wiezik",
+            "url": "https://www.europarl.europa.eu/meps/sk/197769/MICHAL_WIEZIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Michal Wiezik",
+            "url": "https://www.europarl.europa.eu/meps/sk/197769/MICHAL_WIEZIK/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "lucia-yar",
+      "name": "Lucia Yar",
+      "sortName": "Yar Lucia YAR",
+      "roles": [
+        {
+          "title": "Poslankyňa Európskeho parlamentu",
+          "institution": "european-parliament",
+          "source": {
+            "title": "Profil v Európskom parlamente · Lucia Yar",
+            "url": "https://www.europarl.europa.eu/meps/sk/257011/LUCIA_YAR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "national-party",
+          "label": "Progresívne Slovensko",
+          "partyId": "218725",
+          "source": {
+            "title": "Profil v Európskom parlamente · Lucia Yar",
+            "url": "https://www.europarl.europa.eu/meps/sk/257011/LUCIA_YAR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        },
+        {
+          "kind": "group",
+          "label": "skupina Renew Europe",
+          "source": {
+            "title": "Profil v Európskom parlamente · Lucia Yar",
+            "url": "https://www.europarl.europa.eu/meps/sk/257011/LUCIA_YAR/home",
+            "publisher": "Európsky parlament",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "anna-belousovova",
+      "name": "Anna Belousovová",
+      "sortName": "Belousovová Anna Belousovová",
+      "roles": [
+        {
+          "title": "Predsedníčka · Alternatíva pre Slovensko",
+          "institution": "party",
+          "from": "2011-12-05",
+          "source": {
+            "title": "Výpis z registra · Alternatíva pre Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201296",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predsedníčka",
+          "partyId": "201296",
+          "from": "2011-12-05",
+          "source": {
+            "title": "Výpis z registra · Alternatíva pre Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201296",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "peter-pcolinsky",
+      "name": "Peter Pčolinský",
+      "sortName": "Pčolinský Peter Pčolinský",
+      "roles": [
+        {
+          "title": "Predseda · Bratia Slovenska",
+          "institution": "party",
+          "from": "2026-02-13",
+          "source": {
+            "title": "Výpis z registra · Bratia Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153006",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153006",
+          "from": "2026-02-13",
+          "source": {
+            "title": "Výpis z registra · Bratia Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153006",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jaroslav-nad",
+      "name": "Jaroslav Naď",
+      "sortName": "Naď Jaroslav Naď",
+      "roles": [
+        {
+          "title": "Predseda · Demokrati",
+          "institution": "party",
+          "from": "2023-12-18",
+          "source": {
+            "title": "Výpis z registra · Demokrati",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=219453",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "219453",
+          "from": "2023-12-18",
+          "source": {
+            "title": "Výpis z registra · Demokrati",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=219453",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ludovit-kanik",
+      "name": "Ľudovít Kanik",
+      "sortName": "Kanik Ľudovít Kanik",
+      "roles": [
+        {
+          "title": "Predseda · Demokrati Slovenska",
+          "institution": "party",
+          "from": "2015-12-10",
+          "source": {
+            "title": "Výpis z registra · Demokrati Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152952",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "152952",
+          "from": "2015-12-10",
+          "source": {
+            "title": "Výpis z registra · Demokrati Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152952",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pavel-macko",
+      "name": "Pavel Macko",
+      "sortName": "Macko Pavel Macko",
+      "roles": [
+        {
+          "title": "Predseda · Demokratická strana - Občianski demokrati Slovenska",
+          "institution": "party",
+          "from": "2022-02-10",
+          "source": {
+            "title": "Výpis z registra · Demokratická strana - Občianski demokrati Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208879",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "208879",
+          "from": "2022-02-10",
+          "source": {
+            "title": "Výpis z registra · Demokratická strana - Občianski demokrati Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208879",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pavol-slota",
+      "name": "Pavol Slota",
+      "sortName": "Slota Pavol Slota",
+      "roles": [
+        {
+          "title": "Predseda · DOMOV národná strana",
+          "institution": "party",
+          "from": "2022-05-03",
+          "source": {
+            "title": "Výpis z registra · DOMOV národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152953",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "152953",
+          "from": "2022-05-03",
+          "source": {
+            "title": "Výpis z registra · DOMOV národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152953",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "martin-winkler",
+      "name": "Martin Winkler",
+      "sortName": "Winkler Martin Winkler",
+      "roles": [
+        {
+          "title": "Predseda · Dunaj",
+          "institution": "party",
+          "from": "2026-02-12",
+          "source": {
+            "title": "Výpis z registra · Dunaj",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302089",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "302089",
+          "from": "2026-02-12",
+          "source": {
+            "title": "Výpis z registra · Dunaj",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302089",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "igor-matovic",
+      "name": "Igor Matovič",
+      "sortName": "Matovič Igor Matovič",
+      "roles": [
+        {
+          "title": "Predseda · Hnutie SLOVENSKO",
+          "institution": "party",
+          "from": "2011-12-01",
+          "source": {
+            "title": "Výpis z registra · Hnutie SLOVENSKO",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201471",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "201471",
+          "from": "2011-12-01",
+          "source": {
+            "title": "Výpis z registra · Hnutie SLOVENSKO",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201471",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "peter-marcek",
+      "name": "Peter Marček",
+      "sortName": "Marček Peter Marček",
+      "roles": [
+        {
+          "title": "Predseda strany · Jednota Slovanov",
+          "institution": "party",
+          "from": "2025-04-25",
+          "source": {
+            "title": "Výpis z registra · Jednota Slovanov",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228467",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda strany",
+          "partyId": "228467",
+          "from": "2025-04-25",
+          "source": {
+            "title": "Výpis z registra · Jednota Slovanov",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228467",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "milan-majersky",
+      "name": "Milan Majerský",
+      "sortName": "Majerský Milan Majerský",
+      "roles": [
+        {
+          "title": "Predseda · KDH - Kresťanskodemokratické hnutie",
+          "institution": "party",
+          "from": "2020-10-13",
+          "source": {
+            "title": "Výpis z registra · KDH - Kresťanskodemokratické hnutie",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152973",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "152973",
+          "from": "2020-10-13",
+          "source": {
+            "title": "Výpis z registra · KDH - Kresťanskodemokratické hnutie",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152973",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jozef-hrdlicka",
+      "name": "Jozef Hrdlička",
+      "sortName": "Hrdlička Jozef Hrdlička",
+      "roles": [
+        {
+          "title": "Predseda · Komunistická strana Slovenska",
+          "institution": "party",
+          "from": "2007-01-02",
+          "source": {
+            "title": "Výpis z registra · Komunistická strana Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153013",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153013",
+          "from": "2007-01-02",
+          "source": {
+            "title": "Výpis z registra · Komunistická strana Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153013",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "milan-krajniak",
+      "name": "Milan Krajniak",
+      "sortName": "Krajniak Milan Krajniak",
+      "roles": [
+        {
+          "title": "Predseda · Konzervatívci - Kresťanská únia",
+          "institution": "party",
+          "from": "2024-11-13",
+          "source": {
+            "title": "Výpis z registra · Konzervatívci - Kresťanská únia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153164",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153164",
+          "from": "2024-11-13",
+          "source": {
+            "title": "Výpis z registra · Konzervatívci - Kresťanská únia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153164",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ladislav-lorinc",
+      "name": "Ladislav Lörinc",
+      "sortName": "Lörinc Ladislav Lörinc",
+      "roles": [
+        {
+          "title": "Predseda · Košická strana",
+          "institution": "party",
+          "from": "2023-04-14",
+          "source": {
+            "title": "Výpis z registra · Košická strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228423",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228423",
+          "from": "2023-04-14",
+          "source": {
+            "title": "Výpis z registra · Košická strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228423",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ivan-lacho",
+      "name": "Ivan Lacho",
+      "sortName": "Lacho Ivan Lacho",
+      "roles": [
+        {
+          "title": "Predseda · KRAJINA",
+          "institution": "party",
+          "from": "2025-01-03",
+          "source": {
+            "title": "Výpis z registra · KRAJINA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228472",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228472",
+          "from": "2025-01-03",
+          "source": {
+            "title": "Výpis z registra · KRAJINA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228472",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zsolt-simon",
+      "name": "Zsolt Simon",
+      "sortName": "Simon Zsolt Simon",
+      "roles": [
+        {
+          "title": "Predseda · Maďarské fórum",
+          "institution": "party",
+          "from": "2019-06-06",
+          "source": {
+            "title": "Výpis z registra · Maďarské fórum",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222639",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "222639",
+          "from": "2019-06-06",
+          "source": {
+            "title": "Výpis z registra · Maďarské fórum",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222639",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "laszlo-gubik",
+      "name": "László Gubík",
+      "sortName": "Gubík László Gubík",
+      "roles": [
+        {
+          "title": "Predseda · Magyar Szövetség - Maďarská aliancia",
+          "institution": "party",
+          "from": "2024-10-23",
+          "source": {
+            "title": "Výpis z registra · Magyar Szövetség - Maďarská aliancia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224412",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "224412",
+          "from": "2024-10-23",
+          "source": {
+            "title": "Výpis z registra · Magyar Szövetség - Maďarská aliancia",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224412",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "stefan-panenka",
+      "name": "Štefan Panenka",
+      "sortName": "Panenka Štefan Panenka",
+      "roles": [
+        {
+          "title": "Predseda · MySlovensko",
+          "institution": "party",
+          "from": "2023-06-08",
+          "source": {
+            "title": "Výpis z registra · MySlovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=210781",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "210781",
+          "from": "2023-06-08",
+          "source": {
+            "title": "Výpis z registra · MySlovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=210781",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gabor-grendel",
+      "name": "Gábor Grendel",
+      "sortName": "Grendel Gábor Grendel",
+      "roles": [
+        {
+          "title": "Predseda · NOVA",
+          "institution": "party",
+          "from": "2017-06-26",
+          "source": {
+            "title": "Výpis z registra · NOVA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=203999",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "203999",
+          "from": "2017-06-26",
+          "source": {
+            "title": "Výpis z registra · NOVA",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=203999",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ondrej-dostal",
+      "name": "Ondrej Dostál",
+      "sortName": "Dostál Ondrej Dostál",
+      "roles": [
+        {
+          "title": "Predseda · Občianska konzervatívna strana",
+          "institution": "party",
+          "from": "2012-04-26",
+          "source": {
+            "title": "Výpis z registra · Občianska konzervatívna strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153111",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153111",
+          "from": "2012-04-26",
+          "source": {
+            "title": "Výpis z registra · Občianska konzervatívna strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153111",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zuzana-subova",
+      "name": "Zuzana Šubová",
+      "sortName": "Šubová Zuzana Šubová",
+      "roles": [
+        {
+          "title": "Predsedníčka · Pirátska strana - Slovensko",
+          "institution": "party",
+          "from": "2023-05-25",
+          "source": {
+            "title": "Výpis z registra · Pirátska strana - Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=159071",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predsedníčka",
+          "partyId": "159071",
+          "from": "2023-05-25",
+          "source": {
+            "title": "Výpis z registra · Pirátska strana - Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=159071",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "roman-stopka",
+      "name": "Roman Stopka",
+      "sortName": "Stopka Roman Stopka",
+      "roles": [
+        {
+          "title": "Predseda · Práca slovenského národa",
+          "institution": "party",
+          "from": "2016-07-14",
+          "source": {
+            "title": "Výpis z registra · Práca slovenského národa",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153197",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153197",
+          "from": "2016-07-14",
+          "source": {
+            "title": "Výpis z registra · Práca slovenského národa",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153197",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "zoroslav-kollar",
+      "name": "Zoroslav Kollár",
+      "sortName": "Kollár Zoroslav Kollár",
+      "roles": [
+        {
+          "title": "Predseda · Právo na pravdu",
+          "institution": "party",
+          "from": "2026-02-10",
+          "source": {
+            "title": "Výpis z registra · Právo na pravdu",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302087",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "302087",
+          "from": "2026-02-10",
+          "source": {
+            "title": "Výpis z registra · Právo na pravdu",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=302087",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "michal-simecka",
+      "name": "Michal Šimečka",
+      "sortName": "Šimečka Michal Šimečka",
+      "roles": [
+        {
+          "title": "Predseda · Progresívne Slovensko",
+          "institution": "party",
+          "from": "2022-08-10",
+          "source": {
+            "title": "Výpis z registra · Progresívne Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=218725",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "218725",
+          "from": "2022-08-10",
+          "source": {
+            "title": "Výpis z registra · Progresívne Slovensko",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=218725",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "branislav-grohling",
+      "name": "Branislav Gröhling",
+      "sortName": "Gröhling Branislav Gröhling",
+      "roles": [
+        {
+          "title": "Predseda · Sloboda a Solidarita",
+          "institution": "party",
+          "from": "2024-04-05",
+          "source": {
+            "title": "Výpis z registra · Sloboda a Solidarita",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153180",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153180",
+          "from": "2024-04-05",
+          "source": {
+            "title": "Výpis z registra · Sloboda a Solidarita",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153180",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "andrej-danko",
+      "name": "Andrej Danko",
+      "sortName": "Danko Andrej Danko",
+      "roles": [
+        {
+          "title": "Predseda · Slovenská národná strana",
+          "institution": "party",
+          "from": "2012-10-31",
+          "source": {
+            "title": "Výpis z registra · Slovenská národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152976",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "152976",
+          "from": "2012-10-31",
+          "source": {
+            "title": "Výpis z registra · Slovenská národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=152976",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "robert-svec",
+      "name": "Róbert Švec",
+      "sortName": "Švec Róbert Švec",
+      "roles": [
+        {
+          "title": "Predseda · Slovenské Hnutie Obrody",
+          "institution": "party",
+          "from": "2019-07-30",
+          "source": {
+            "title": "Výpis z registra · Slovenské Hnutie Obrody",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223281",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "223281",
+          "from": "2019-07-30",
+          "source": {
+            "title": "Výpis z registra · Slovenské Hnutie Obrody",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223281",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "martin-belusky",
+      "name": "Martin Beluský",
+      "sortName": "Beluský Martin Beluský",
+      "roles": [
+        {
+          "title": "Predseda · SLOVEXIT",
+          "institution": "party",
+          "from": "2016-07-07",
+          "source": {
+            "title": "Výpis z registra · SLOVEXIT",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153159",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153159",
+          "from": "2016-07-07",
+          "source": {
+            "title": "Výpis z registra · SLOVEXIT",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153159",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "boris-kollar",
+      "name": "Boris Kollár",
+      "sortName": "Kollár Boris Kollár",
+      "roles": [
+        {
+          "title": "Predseda · SME RODINA A SULÍKOVCI",
+          "institution": "party",
+          "from": "2015-11-25",
+          "source": {
+            "title": "Výpis z registra · SME RODINA A SULÍKOVCI",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=200623",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "200623",
+          "from": "2015-11-25",
+          "source": {
+            "title": "Výpis z registra · SME RODINA A SULÍKOVCI",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=200623",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "artur-bekmatov",
+      "name": "Artúr Bekmatov",
+      "sortName": "Bekmatov Artúr Bekmatov",
+      "roles": [
+        {
+          "title": "Predseda · Socialisti.sk",
+          "institution": "party",
+          "from": "2020-08-26",
+          "source": {
+            "title": "Výpis z registra · Socialisti.sk",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224262",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "224262",
+          "from": "2020-08-26",
+          "source": {
+            "title": "Výpis z registra · Socialisti.sk",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=224262",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jozef-krupa",
+      "name": "Jozef Krúpa",
+      "sortName": "Krúpa Jozef Krúpa",
+      "roles": [
+        {
+          "title": "Predseda · SOM SLOVENSKO - Strana obcí a miest",
+          "institution": "party",
+          "from": "2022-08-16",
+          "source": {
+            "title": "Výpis z registra · SOM SLOVENSKO - Strana obcí a miest",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228392",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228392",
+          "from": "2022-08-16",
+          "source": {
+            "title": "Výpis z registra · SOM SLOVENSKO - Strana obcí a miest",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228392",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "marian-kollar",
+      "name": "Marian Kollár",
+      "sortName": "Kollár Marian Kollár",
+      "roles": [
+        {
+          "title": "Predseda · Spájame Občanov Slovenska - SOSK",
+          "institution": "party",
+          "from": "2023-08-14",
+          "source": {
+            "title": "Výpis z registra · Spájame Občanov Slovenska - SOSK",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228473",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228473",
+          "from": "2023-08-14",
+          "source": {
+            "title": "Výpis z registra · Spájame Občanov Slovenska - SOSK",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228473",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jan-polakovic",
+      "name": "Ján Polakovič",
+      "sortName": "Polakovič Ján Polakovič",
+      "roles": [
+        {
+          "title": "Predseda · Spoločný Cieľ",
+          "institution": "party",
+          "from": "2026-08-20",
+          "source": {
+            "title": "Výpis z registra · Spoločný Cieľ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=303020",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "303020",
+          "from": "2026-08-20",
+          "source": {
+            "title": "Výpis z registra · Spoločný Cieľ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=303020",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "miroslava-suttova",
+      "name": "Miroslava Šuttová",
+      "sortName": "Šuttová Miroslava Šuttová",
+      "roles": [
+        {
+          "title": "Predsedníčka predsedníctva · SPRAVODLIVOSŤ",
+          "institution": "party",
+          "from": "2020-07-29",
+          "source": {
+            "title": "Výpis z registra · SPRAVODLIVOSŤ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201622",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predsedníčka predsedníctva",
+          "partyId": "201622",
+          "from": "2020-07-29",
+          "source": {
+            "title": "Výpis z registra · SPRAVODLIVOSŤ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=201622",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "frantisek-gogh",
+      "name": "František Gőgh",
+      "sortName": "Gőgh František Gőgh",
+      "roles": [
+        {
+          "title": "Predseda · STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+          "institution": "party",
+          "from": "2019-10-14",
+          "source": {
+            "title": "Výpis z registra · STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153188",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153188",
+          "from": "2019-10-14",
+          "source": {
+            "title": "Výpis z registra · STAROSTOVIA A NEZÁVISLÍ KANDIDÁTI",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153188",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "gejza-adam",
+      "name": "Gejza Adam",
+      "sortName": "Adam Gejza Adam",
+      "roles": [
+        {
+          "title": "Predseda · Strana rómskej koalície - SRK",
+          "institution": "party",
+          "from": "2022-12-22",
+          "source": {
+            "title": "Výpis z registra · Strana rómskej koalície - SRK",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153184",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153184",
+          "from": "2022-12-22",
+          "source": {
+            "title": "Výpis z registra · Strana rómskej koalície - SRK",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153184",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "matus-vallo",
+      "name": "Matúš Vallo",
+      "sortName": "Vallo Matúš Vallo",
+      "roles": [
+        {
+          "title": "Predseda · Team Bratislava",
+          "institution": "party",
+          "from": "2022-07-21",
+          "source": {
+            "title": "Výpis z registra · Team Bratislava",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228341",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228341",
+          "from": "2022-07-21",
+          "source": {
+            "title": "Výpis z registra · Team Bratislava",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228341",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "marek-hattas",
+      "name": "Marek Hattas",
+      "sortName": "Hattas Marek Hattas",
+      "roles": [
+        {
+          "title": "Predseda · Tím Kraj Nitra - Združenie kandidátov Nitrianskeho kraja",
+          "institution": "party",
+          "from": "2022-08-05",
+          "source": {
+            "title": "Výpis z registra · Tím Kraj Nitra - Združenie kandidátov Nitrianskeho kraja",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228363",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "228363",
+          "from": "2022-08-05",
+          "source": {
+            "title": "Výpis z registra · Tím Kraj Nitra - Združenie kandidátov Nitrianskeho kraja",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=228363",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "martin-chren",
+      "name": "Martin Chren",
+      "sortName": "Chren Martin Chren",
+      "roles": [
+        {
+          "title": "Predseda · TÍM RUŽINOV",
+          "institution": "party",
+          "from": "2025-12-10",
+          "source": {
+            "title": "Výpis z registra · TÍM RUŽINOV",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208906",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "208906",
+          "from": "2025-12-10",
+          "source": {
+            "title": "Výpis z registra · TÍM RUŽINOV",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208906",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "milos-kristofik",
+      "name": "Miloš Krištofík",
+      "sortName": "Krištofík Miloš Krištofík",
+      "roles": [
+        {
+          "title": "Predseda · Trnava pre každého",
+          "institution": "party",
+          "from": "2025-07-16",
+          "source": {
+            "title": "Výpis z registra · Trnava pre každého",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222454",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "222454",
+          "from": "2025-07-16",
+          "source": {
+            "title": "Výpis z registra · Trnava pre každého",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222454",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "luciana-hoptova",
+      "name": "Luciána Hoptová",
+      "sortName": "Hoptová Luciána Hoptová",
+      "roles": [
+        {
+          "title": "Predsedníčka · ÚSVIT",
+          "institution": "party",
+          "from": "2022-05-18",
+          "source": {
+            "title": "Výpis z registra · ÚSVIT",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153133",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predsedníčka",
+          "partyId": "153133",
+          "from": "2022-05-18",
+          "source": {
+            "title": "Výpis z registra · ÚSVIT",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153133",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ivan-stanovic",
+      "name": "Ivan Stanovič",
+      "sortName": "Stanovič Ivan Stanovič",
+      "roles": [
+        {
+          "title": "Predseda · Vlastenecký blok",
+          "institution": "party",
+          "from": "2021-11-09",
+          "source": {
+            "title": "Výpis z registra · Vlastenecký blok",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208945",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "208945",
+          "from": "2021-11-09",
+          "source": {
+            "title": "Výpis z registra · Vlastenecký blok",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=208945",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "veronika-remisova",
+      "name": "Veronika Remišová",
+      "sortName": "Remišová Veronika Remišová",
+      "roles": [
+        {
+          "title": "Predsedníčka · ZA ĽUDÍ",
+          "institution": "party",
+          "from": "2020-09-21",
+          "source": {
+            "title": "Výpis z registra · ZA ĽUDÍ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223985",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predsedníčka",
+          "partyId": "223985",
+          "from": "2020-09-21",
+          "source": {
+            "title": "Výpis z registra · ZA ĽUDÍ",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=223985",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "jan-budaj",
+      "name": "Ján Budaj",
+      "sortName": "Budaj Ján Budaj",
+      "roles": [
+        {
+          "title": "Predseda · Zmena zdola, Demokratická únia Slovenska",
+          "institution": "party",
+          "from": "2001-03-07",
+          "source": {
+            "title": "Výpis z registra · Zmena zdola, Demokratická únia Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153102",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "153102",
+          "from": "2001-03-07",
+          "source": {
+            "title": "Výpis z registra · Zmena zdola, Demokratická únia Slovenska",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=153102",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "tibor-penzes",
+      "name": "Tibor Pénzeš",
+      "sortName": "Pénzeš Tibor Pénzeš",
+      "roles": [
+        {
+          "title": "Predseda · ŽIVOT - národná strana",
+          "institution": "party",
+          "from": "2023-06-30",
+          "source": {
+            "title": "Výpis z registra · ŽIVOT - národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222528",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ],
+      "relationships": [
+        {
+          "kind": "leadership",
+          "label": "predseda",
+          "partyId": "222528",
+          "from": "2023-06-30",
+          "source": {
+            "title": "Výpis z registra · ŽIVOT - národná strana",
+            "url": "https://rez.vs.minv.sk/PolitickeStrany/detail?id_spolok=222528",
+            "publisher": "Ministerstvo vnútra SR",
+            "checked": "2026-12-08"
+          }
+        }
+      ]
+    }
+  ],
+  "coalitions2023": [
+    {
+      "name": "OĽANO A PRIATELIA, KÚ a ZA ĽUDÍ",
+      "partyIds": [
+        "201471",
+        "153164",
+        "223985"
+      ],
+      "seats": 16,
+      "source": {
+        "title": "Mandáty pridelené politickým subjektom · NR SR 2023",
+        "url": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+        "publisher": "Štatistický úrad SR",
+        "checked": "2026-12-08"
+      }
+    }
+  ]
+}

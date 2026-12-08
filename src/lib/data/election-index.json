@@ -1,0 +1,333 @@
+{
+  "nrsr-2023": {
+    "checked": "2026-12-08",
+    "count": 2722,
+    "areas": [],
+    "sources": [
+      {
+        "label": "1. Pirátska strana - Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_01.pdf"
+      },
+      {
+        "label": "2. PRINCÍP",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_02.pdf"
+      },
+      {
+        "label": "3. Progresívne Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_03.pdf"
+      },
+      {
+        "label": "4. SPOLOČNE OBČANIA SLOVENSKA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_04.pdf"
+      },
+      {
+        "label": "5. OĽANO A PRIATELIA: OBYČAJNÍ ĽUDIA (OĽANO), NEZÁVISLÍ KANDIDÁTI (NEKA), NOVA, SLOBODNÍ A ZODPOVEDNÍ, PAČIVALE ROMA, MAGYAR SZÍVEK a Kresťanská únia a ZA ĽUDÍ",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_05.pdf"
+      },
+      {
+        "label": "6. Komunistická strana Slovenska",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_06.pdf"
+      },
+      {
+        "label": "7. Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_07.pdf"
+      },
+      {
+        "label": "8. Vlastenecký blok",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_08.pdf"
+      },
+      {
+        "label": "9. Modrí, Most - Híd",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_09.pdf"
+      },
+      {
+        "label": "10. SPRAVODLIVOSŤ",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_10.pdf"
+      },
+      {
+        "label": "11. Slovenské Hnutie Obrody",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_11.pdf"
+      },
+      {
+        "label": "12. Sloboda a Solidarita",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_12.pdf"
+      },
+      {
+        "label": "13. SME RODINA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_13.pdf"
+      },
+      {
+        "label": "14. MySlovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_14.pdf"
+      },
+      {
+        "label": "15. Slovenská národná strana",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_15.pdf"
+      },
+      {
+        "label": "16. SMER - sociálna demokracia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_16.pdf"
+      },
+      {
+        "label": "17. HLAS - sociálna demokracia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_17.pdf"
+      },
+      {
+        "label": "18. SZÖVETSÉG - Magyarok. Nemzetiségek. Regiók. | ALIANCIA - Maďari. Národnosti. Regióny",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_18.pdf"
+      },
+      {
+        "label": "19. SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_19.pdf"
+      },
+      {
+        "label": "20. SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_20.pdf"
+      },
+      {
+        "label": "21. Kotlebovci - Ľudová strana Naše Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_21.pdf"
+      },
+      {
+        "label": "22. Demokrati",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_22.pdf"
+      },
+      {
+        "label": "23. Kresťanskodemokratické hnutie",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_23.pdf"
+      },
+      {
+        "label": "24. KARMA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_24.pdf"
+      },
+      {
+        "label": "25. REPUBLIKA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/100_nr_sr/nr20_3kandidati/NR23_25.pdf"
+      }
+    ]
+  },
+  "ep-2024": {
+    "checked": "2026-12-08",
+    "count": 308,
+    "areas": [],
+    "sources": [
+      {
+        "label": "1. Slovenský PATRIOT",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK01.pdf"
+      },
+      {
+        "label": "2. MySlovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK02.pdf"
+      },
+      {
+        "label": "3. Demokrati",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK03.pdf"
+      },
+      {
+        "label": "4. Magyar Szövetség - Maďarská aliancia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK04.pdf"
+      },
+      {
+        "label": "5. SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK05.pdf"
+      },
+      {
+        "label": "6. Spájame Občanov Slovenska - SOSK",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK06.pdf"
+      },
+      {
+        "label": "7. Pirátska strana - Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK07.pdf"
+      },
+      {
+        "label": "8. SPOLOČNE OBČANIA SLOVENSKA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK08.pdf"
+      },
+      {
+        "label": "9. Socialisti.sk",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK09.pdf"
+      },
+      {
+        "label": "10. Slovenská národná strana",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK10.pdf"
+      },
+      {
+        "label": "11. REPUBLIKA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK11.pdf"
+      },
+      {
+        "label": "12. Slovenská ľudová strana Andreja Hlinku",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK12.pdf"
+      },
+      {
+        "label": "13. SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK13.pdf"
+      },
+      {
+        "label": "14. Kotlebovci - Ľudová strana Naše Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK14.pdf"
+      },
+      {
+        "label": "15. ZDRAVÝ ROZUM",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK15.pdf"
+      },
+      {
+        "label": "16. Komunistická strana Slovenska",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK16.pdf"
+      },
+      {
+        "label": "17. Kresťanská únia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK17.pdf"
+      },
+      {
+        "label": "18. SMER - sociálna demokracia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK18.pdf"
+      },
+      {
+        "label": "19. Kresťanskodemokratické hnutie",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK19.pdf"
+      },
+      {
+        "label": "20. Sloboda a Solidarita",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK20.pdf"
+      },
+      {
+        "label": "21. Progresívne Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK21.pdf"
+      },
+      {
+        "label": "22. SLOVENSKO, ZA ĽUDÍ",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK22.pdf"
+      },
+      {
+        "label": "23. HLAS - sociálna demokracia",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP24_ZZK23.pdf"
+      },
+      {
+        "label": "24. Volt Slovensko",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/120_ep/ep24_kandidati/EP25_ZZK24.pdf"
+      }
+    ]
+  },
+  "vuc-2026": {
+    "checked": "2026-12-08",
+    "count": 2528,
+    "areas": [
+      "Bratislavský samosprávny kraj",
+      "Trnavský samosprávny kraj",
+      "Trenčiansky samosprávny kraj",
+      "Nitriansky samosprávny kraj",
+      "Žilinský samosprávny kraj",
+      "Banskobystrický samosprávny kraj",
+      "Prešovský samosprávny kraj",
+      "Košický samosprávny kraj"
+    ],
+    "sources": [
+      {
+        "label": "Predsedovia / predsedníčky VÚC",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Predseda.xlsx"
+      },
+      {
+        "label": "Poslanci / poslankyne VÚC",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/140_vuc/VUC26_ZZK-Poslanci.xlsx"
+      }
+    ]
+  },
+  "komunalne-2026": {
+    "checked": "2026-12-08",
+    "count": 46744,
+    "areas": [
+      "Bratislava",
+      "Bratislava I",
+      "Bratislava II",
+      "Bratislava III",
+      "Bratislava IV",
+      "Bratislava V",
+      "Malacky",
+      "Pezinok",
+      "Senec",
+      "Dunajská Streda",
+      "Galanta",
+      "Hlohovec",
+      "Piešťany",
+      "Senica",
+      "Skalica",
+      "Trnava",
+      "Bánovce nad Bebravou",
+      "Ilava",
+      "Myjava",
+      "Nové Mesto nad Váhom",
+      "Partizánske",
+      "Považská Bystrica",
+      "Prievidza",
+      "Púchov",
+      "Trenčín",
+      "Komárno",
+      "Levice",
+      "Nitra",
+      "Nové Zámky",
+      "Šaľa",
+      "Topoľčany",
+      "Zlaté Moravce",
+      "Bytča",
+      "Čadca",
+      "Dolný Kubín",
+      "Kysucké Nové Mesto",
+      "Liptovský Mikuláš",
+      "Martin",
+      "Námestovo",
+      "Ružomberok",
+      "Turčianske Teplice",
+      "Tvrdošín",
+      "Žilina",
+      "Banská Bystrica",
+      "Banská Štiavnica",
+      "Brezno",
+      "Detva",
+      "Krupina",
+      "Lučenec",
+      "Poltár",
+      "Revúca",
+      "Rimavská Sobota",
+      "Veľký Krtíš",
+      "Zvolen",
+      "Žarnovica",
+      "Žiar nad Hronom",
+      "Bardejov",
+      "Humenné",
+      "Kežmarok",
+      "Levoča",
+      "Medzilaborce",
+      "Poprad",
+      "Prešov",
+      "Sabinov",
+      "Snina",
+      "Stará Ľubovňa",
+      "Stropkov",
+      "Svidník",
+      "Vranov nad Topľou",
+      "Gelnica",
+      "Košice",
+      "Košice I",
+      "Košice II",
+      "Košice III",
+      "Košice IV",
+      "Košice okolie",
+      "Michalovce",
+      "Rožňava",
+      "Sobrance",
+      "Spišská Nová Ves",
+      "Trebišov"
+    ],
+    "sources": [
+      {
+        "label": "Starostovia / primátori",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Starosta.xlsx"
+      },
+      {
+        "label": "Poslanci / poslankyne zastupiteľstiev",
+        "url": "https://www.minv.sk/swift_data/source/verejna_sprava/volby_a_referendum/150_oso/OSO26_ZZK-Poslanci.xlsx"
+      }
+    ]
+  }
+}
