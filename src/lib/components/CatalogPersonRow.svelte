@@ -19,4 +19,3 @@
   query={parliament ? `"${person.name}" Národná rada SR` : searchQuery(person)}
   makePrompt={(url) => buildPrompt(person, url)}
   source={parliament && mp ? { url: mp.officialUrl, label: 'Oficiálny profil NR SR', text: 'NR SR' } : undefined} />
-EOF
