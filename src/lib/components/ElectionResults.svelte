@@ -1,10 +1,12 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { ArrowUpRight, ChevronLeft, ChevronRight } from '@lucide/svelte';
-  import { normalizeSearch } from '$lib/catalog';
+  import { ChevronLeft, ChevronRight } from '@lucide/svelte';
+  import { buildSourcePrompt, normalizeSearch } from '$lib/catalog';
   import type { Candidate, ElectionSnapshot, ElectionSummary } from '$lib/election-schema';
   import { outcomeLabels, type ElectionId } from '$lib/elections';
+  import { ballotPosition, candidacyContext, candidacyLocation, candidateHref, candidateKey, describeCandidacy } from '$lib/person-records';
   import DirectoryFilters from './DirectoryFilters.svelte';
+  import PersonRow from './PersonRow.svelte';
 
   let { id, summary }: { id: ElectionId; summary: ElectionSummary } = $props();
   let snapshot = $state.raw<ElectionSnapshot>();
@@ -95,20 +97,13 @@
   </div>
   {#if visible.length}
     <ul class="surface divide-y divide-line" aria-label="Výsledky vyhľadávania kandidátov">
-      {#each visible as [first, last, number, nomination, sourceId, region, place, district, outcome] (`${sourceId}:${region}:${place}:${district}:${number}`)}
-        {@const citation = snapshot.sources[sourceId]}
-        <li class="grid gap-2 p-4 sm:grid-cols-[minmax(0,0.9fr)_minmax(0,1.3fr)_auto] sm:items-start sm:gap-4 sm:px-5">
-          <div class="min-w-0">
-            <p class="font-bold">{first} {last}</p>
-            <p class="mt-0.5 text-xs text-muted">Č. kandidáta {number}{district === null ? '' : ` · obvod ${district}`}</p>
-          </div>
-          <div class="min-w-0 text-sm wrap-break-word">
-            <p class="font-semibold">{snapshot.nominations[nomination]}</p>
-            {#if region !== null}<p class="mt-0.5 text-xs text-muted">{place === null ? '' : `${snapshot.places[place]} · `}{snapshot.areas[region]} · {citation.label}</p>{/if}
-            {#if outcome}<span class="badge badge-sm badge-secondary mt-1.5">{outcomeLabels[outcome]}</span>{/if}
-          </div>
-          <a class="inline-link w-fit text-sm" href={citation.url} aria-label={`Zdroj kandidatúry: ${first} ${last} · ${citation.label}`} rel="noreferrer">Zdroj <ArrowUpRight size={13} class="mb-0.5 inline" aria-hidden="true" /></a>
-        </li>
+      {#each visible as row (candidateKey(row))}
+        {@const entry = describeCandidacy(id, row, snapshot)}
+        {@const context = candidacyContext(entry)}
+        <PersonRow name={entry.name} href={candidateHref(id, row)} subtitle={ballotPosition(entry)} description={entry.nomination}
+          note={candidacyLocation(entry)} badge={entry.outcome ? outcomeLabels[entry.outcome] : undefined}
+          query={`"${entry.name}" ${context}`} makePrompt={(url) => buildSourcePrompt(entry.name, context, [entry.source.url], url)}
+          source={{ url: entry.source.url, label: `Zdroj kandidatúry · ${entry.source.label}` }} />
       {/each}
     </ul>
   {:else}

@@ -7,8 +7,7 @@
   const stats = $derived([
     { href: '/strany/', icon: Building2, count: data.partyCount, label: 'strán a hnutí' },
     { href: '/volby/', icon: Vote, count: data.candidacyCount, label: 'kandidatúr vo voľbách' },
-    { href: '/parlament/', icon: Landmark, count: data.mpCount, label: 'poslancov NR SR' },
-    { href: '/politici/', icon: UsersRound, count: data.profileCount, label: 'podrobných profilov' }
+    { href: '/parlament/', icon: Landmark, count: data.mpCount, label: 'poslancov NR SR' }
   ]);
 </script>
 
@@ -27,20 +26,20 @@
       <form class="mt-7 flex flex-wrap gap-2 sm:mt-8" method="get" action="/politici/">
         <label class="input min-w-0 flex-[1_1_13rem] bg-base-100 text-base-content sm:max-w-80">
           <Search size={17} aria-hidden="true" class="text-muted" />
-          <span class="sr-only">Meno v adresári profilov</span>
-          <input type="search" name="q" placeholder="Meno v adresári profilov" />
+          <span class="sr-only">Meno v adresári osôb</span>
+          <input type="search" name="q" placeholder="Meno v adresári osôb" />
         </label>
-        <button class="btn btn-accent" type="submit">Hľadať profil <ArrowRight size={17} aria-hidden="true" /></button>
+        <button class="btn btn-accent" type="submit">Hľadať osobu <ArrowRight size={17} aria-hidden="true" /></button>
       </form>
       <a class="mt-3 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#f3c9a5] underline underline-offset-4" href="/volby/">Hľadať kandidátov podľa volieb <ArrowRight size={15} aria-hidden="true" /></a>
     </div>
-    <ul class="mt-8 grid w-full max-w-sm grid-cols-1 gap-3 min-[360px]:grid-cols-2 lg:mt-0 lg:justify-self-end" aria-label="Rozsah katalógu">
+    <ul class="mt-8 grid w-full max-w-lg grid-cols-1 gap-3 min-[520px]:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 lg:mt-0 lg:justify-self-end" aria-label="Rozsah katalógu">
       {#each stats as { href, icon: Icon, count, label } (href)}
         <li class="min-w-0">
-          <a {href} class="block h-full rounded-xl border border-white/20 bg-white/7 px-3 py-4 backdrop-blur-sm transition hover:border-[#f3c9a5] hover:bg-white/12 focus-visible:outline-[#f3c9a5] sm:px-5 sm:py-5">
-            <Icon size={20} class="mb-3 text-[#f3c9a5]" aria-hidden="true" />
-            <p class="text-2xl font-bold tracking-tight tabular-nums sm:text-3xl">{formatCount.format(count)}</p>
-            <p class="mt-1 text-sm text-[#e1e9e3]">{label}</p>
+          <a {href} class="flex h-full flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-white/20 bg-white/7 p-3 backdrop-blur-sm transition hover:border-[#f3c9a5] hover:bg-white/12 focus-visible:outline-[#f3c9a5] min-[520px]:block lg:flex xl:block">
+            <Icon size={20} class="text-[#f3c9a5] min-[520px]:mb-3 lg:mb-0 xl:mb-3" aria-hidden="true" />
+            <p class="text-2xl font-bold tracking-tight tabular-nums">{formatCount.format(count)}</p>
+            <p class="text-sm text-[#e1e9e3] min-[520px]:mt-1 lg:mt-0 xl:mt-1">{label}</p>
           </a>
         </li>
       {/each}

@@ -1,0 +1,54 @@
+{
+  "parliament": {
+    "808": "igor-matovic",
+    "1178": "milan-majersky",
+    "910": "gabor-grendel",
+    "779": "ondrej-dostal",
+    "1114": "michal-simecka",
+    "971": "branislav-grohling",
+    "929": "andrej-danko",
+    "905": "veronika-remisova"
+  },
+  "candidacies": {
+    "nrsr-2023": {
+      "2:1": "michal-simecka",
+      "2:9": "michal-wiezik",
+      "4:147": "veronika-remisova",
+      "4:149": "gabor-grendel",
+      "4:150": "igor-matovic",
+      "11:2": "branislav-grohling",
+      "11:15": "ondrej-dostal",
+      "14:1": "andrej-danko",
+      "15:1": "robert-fico",
+      "15:2": "juraj-blanar",
+      "15:3": "lubos-blaha",
+      "15:4": "richard-takac",
+      "15:5": "ladislav-kamenicky",
+      "15:6": "erik-kalinak",
+      "15:7": "robert-kalinak",
+      "15:19": "boris-susko",
+      "16:2": "denisa-sakova",
+      "16:4": "erik-tomas",
+      "16:6": "matus-sutaj-estok",
+      "16:9": "tomas-drucker",
+      "22:1": "milan-majersky"
+    },
+    "ep-2024": {
+      "10:1": "milan-uhrik",
+      "10:2": "milan-mazurek",
+      "17:1": "monika-benova",
+      "17:2": "lubos-blaha",
+      "17:3": "erik-kalinak",
+      "17:4": "judita-lassakova",
+      "17:5": "katarina-roth-nevedalova",
+      "18:1": "miriam-lexmann",
+      "20:1": "ludovit-odor",
+      "20:2": "lubica-karvasova",
+      "20:3": "martin-hojsik",
+      "20:4": "veronika-cifrova-ostrihonova",
+      "20:5": "michal-wiezik",
+      "20:6": "lucia-yar",
+      "22:2": "branislav-ondrus"
+    }
+  }
+}

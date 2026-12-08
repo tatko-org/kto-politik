@@ -1,9 +1,10 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { ArrowLeft, ArrowUpRight, Search, Sparkles } from '@lucide/svelte';
-  import CopyText from '$lib/components/CopyText.svelte';
+  import { ArrowLeft, ArrowUpRight } from '@lucide/svelte';
+  import CandidacyDetails from '$lib/components/CandidacyDetails.svelte';
+  import ProfileTools from '$lib/components/ProfileTools.svelte';
   import SourceLink from '$lib/components/SourceLink.svelte';
-  import { buildPrompt, formatDate, formatPeriod, googleUrl, institutionLabels, normalizeSearch, personChecked, primaryRole, relationshipLabels, searchQuery } from '$lib/catalog';
+  import { buildPrompt, formatDate, formatPeriod, institutionLabels, normalizeSearch, personChecked, primaryRole, relationshipLabels, searchQuery } from '$lib/catalog';
   import type { PageProps } from './$types';
 
   let { data }: PageProps = $props();
@@ -42,6 +43,9 @@
               <p class="font-semibold">{entry.title}</p>
               {#if period}<p class="text-sm text-muted">{period}</p>{/if}
               <SourceLink source={entry.source} />
+              {#if entry.institution === 'national-council' && data.officialMpUrl}
+                <a class="inline-link w-fit text-sm" href={data.officialMpUrl} rel="noreferrer">Oficiálny profil NR SR <ArrowUpRight size={14} class="mb-0.5 inline" aria-hidden="true" /></a>
+              {/if}
             </li>
           {/each}
         </ul>
@@ -73,24 +77,10 @@
           <p class="mt-3 rounded-lg bg-base-200 p-3 text-sm text-muted">Katalóg zatiaľ neuvádza doložené politické väzby. To neznamená, že je osoba nezávislá.</p>
         {/if}
       </section>
+
+      {#if data.candidacies.length}<CandidacyDetails entries={data.candidacies} />{/if}
     </div>
 
-    {#key person.slug}
-      <aside class="grid gap-5" aria-label="Nástroje na ďalšie overovanie">
-        <section class="surface p-5 sm:p-6" aria-labelledby="vyhladat">
-          <span class="label-icon"><Search size={20} aria-hidden="true" /></span>
-          <h2 class="mt-3 text-lg font-bold tracking-tight" id="vyhladat">Vyhľadať na webe</h2>
-          <p class="mt-2 text-sm leading-relaxed text-muted">Odkaz žiada o menej personalizované výsledky. Neotvorí súkromné okno ani nezaručuje vyhľadávanie bez histórie.</p>
-          <a class="btn btn-primary btn-sm mt-4" href={googleUrl(query)} rel="noreferrer">Hľadať na Googli <ArrowUpRight size={16} aria-hidden="true" /></a>
-          <div class="mt-3"><CopyText text={query} label="Kopírovať dopyt" preview="Zobraziť dopyt pre súkromné okno" rows={2} /></div>
-        </section>
-        <section class="surface p-5 sm:p-6" aria-labelledby="ai">
-          <span class="label-icon"><Sparkles size={20} aria-hidden="true" /></span>
-          <h2 class="mt-3 text-lg font-bold tracking-tight" id="ai">Zadanie pre AI zhrnutie</h2>
-          <p class="mt-2 text-sm leading-relaxed text-muted">Vložte zadanie do chatbota podľa vlastného výberu. Zhrnutie si overte v pôvodných zdrojoch; katalóg ho negeneruje.</p>
-          <div class="mt-4"><CopyText text={prompt} label="Kopírovať zadanie" preview="Zobraziť celé zadanie" rows={7} /></div>
-        </section>
-      </aside>
-    {/key}
+    {#key person.slug}<ProfileTools {query} {prompt} />{/key}
   </div>
 </div>

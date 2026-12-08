@@ -1,6 +1,6 @@
 <script lang="ts">
   import { ArrowLeft, BadgeCheck } from '@lucide/svelte';
-  import PersonRow from '$lib/components/PersonRow.svelte';
+  import CatalogPersonRow from '$lib/components/CatalogPersonRow.svelte';
   import SourceLink from '$lib/components/SourceLink.svelte';
   import { formatDate, partyTypes, relationshipLabels } from '$lib/catalog';
   import type { PageProps } from './$types';
@@ -34,7 +34,7 @@
       {#if data.profiles.length}
         <ul class="divide-y divide-line border-t border-line">
           {#each data.profiles as { person, links } (person.slug)}
-            <li><PersonRow {person} label={links.map((link) => `${relationshipLabels[link.kind]}${link.until ? ' (bývalá)' : ''}`).join(' · ')} /></li>
+            <CatalogPersonRow {person} label={links.map((link) => `${relationshipLabels[link.kind]}${link.until ? ' (bývalá)' : ''}`).join(' · ')} />
           {/each}
         </ul>
       {:else}

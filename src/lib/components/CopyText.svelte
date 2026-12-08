@@ -1,10 +1,10 @@
 <script lang="ts">
-  import { onMount } from 'svelte';
+  import { onMount, untrack } from 'svelte';
   import { Check, Copy } from '@lucide/svelte';
 
-  let { text, label, preview, rows = 4 }: { text: string; label: string; preview: string; rows?: number } = $props();
+  let { text, label, preview, rows = 4, expanded = false }: { text: string; label: string; preview: string; rows?: number; expanded?: boolean } = $props();
   let ready = $state(false);
-  let open = $state(false);
+  let open = $state(untrack(() => expanded));
   let status = $state<'idle' | 'copied' | 'failed'>('idle');
   let field = $state<HTMLTextAreaElement>();
   const id = $props.id();

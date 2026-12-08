@@ -1,8 +1,9 @@
 <script lang="ts">
-  import { ArrowUpRight, Landmark } from '@lucide/svelte';
+  import { ArrowUpRight } from '@lucide/svelte';
+  import CatalogPersonRow from '$lib/components/CatalogPersonRow.svelte';
   import DirectoryFilters from '$lib/components/DirectoryFilters.svelte';
   import { formatDate, matchesSearch, sources } from '$lib/catalog';
-  import { officialMpProfile } from '$lib/elections';
+  import { parliamentRecords } from '$lib/person-records';
   import roster from '$lib/data/parliament.json';
 
   let query = $state('');
@@ -12,7 +13,7 @@
     { value: '', label: 'Všetci poslanci a poslankyne' },
     ...groups.map((label) => ({ value: label, label }))
   ] };
-  const filtered = $derived(roster.members.filter((member) =>
+  const filtered = $derived(parliamentRecords.filter((member) =>
     matchesSearch(query, member.first, member.last, member.group) && (!group || member.group === group)
   ));
 </script>
@@ -34,18 +35,9 @@
   <div class="mt-6"><DirectoryFilters bind:query bind:first={group} placeholder="Meno, priezvisko alebo klub" firstSelect={groupSelect} /></div>
   <p class="mt-5 mb-3 text-sm text-muted" aria-live="polite">Počet osôb: <strong class="text-base-content">{filtered.length}</strong> z {roster.members.length} · zoradené podľa priezviska</p>
   {#if filtered.length}
-    <ul class="grid gap-3 md:grid-cols-2 lg:grid-cols-3" aria-label="Poslanci a poslankyne NR SR">
+    <ul class="surface divide-y divide-line" aria-label="Poslanci a poslankyne NR SR">
       {#each filtered as member (member.id)}
-        <li class="surface min-w-0 overflow-hidden">
-          <a class="group flex h-full items-start gap-3 p-4 hover:bg-secondary/50 focus-visible:outline-offset-[-3px]" href={officialMpProfile(member.id)} rel="noreferrer">
-            <span class="label-icon"><Landmark size={17} aria-hidden="true" /></span>
-            <div class="min-w-0 flex-1">
-              <p class="font-bold group-hover:text-primary">{member.first} {member.last}</p>
-              <p class="mt-0.5 text-sm text-muted">{member.group}</p>
-            </div>
-            <ArrowUpRight size={17} class="mt-1 shrink-0 text-primary" aria-hidden="true" />
-          </a>
-        </li>
+        <CatalogPersonRow person={member.person} parliament />
       {/each}
     </ul>
   {:else}

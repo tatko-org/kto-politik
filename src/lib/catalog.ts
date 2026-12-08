@@ -84,12 +84,16 @@ export function searchQuery(person: Person) {
 
 export function buildPrompt(person: Person, profileUrl?: string) {
   const refs = [...new Set([...person.roles, ...person.relationships].map((item) => item.source.url))];
+  return buildSourcePrompt(person.name, primaryRole(person).title, refs, profileUrl);
+}
+
+export function buildSourcePrompt(name: string, context: string, refs: string[], profileUrl?: string) {
   return [
-    `Priprav stručný vecný profil v slovenčine: ${person.name} (${primaryRole(person).title}).`,
+    `Priprav stručný vecný profil v slovenčine: ${name} (${context}).`,
     ...(profileUrl ? [`Katalógový profil: ${profileUrl}`] : []),
     `Východiskové zdroje:\n${refs.map((url) => `- ${url}`).join('\n')}`,
     'Použi verejné a overiteľné zdroje súvisiace s verejnou činnosťou. Uprednostni primárne zdroje. Pri podstatných tvrdeniach uveď odkaz a dátum, ku ktorému informácia platí, ak je známy.',
-    'Rozlíš súčasné a bývalé funkcie, členstvo v strane, kandidatúru a členstvo v politickej skupine. Jedno nevyvodzuj z druhého. Oddeľ doložené fakty od tvrdení a obvinení; pripíš ich zdroju. Nešpekuluj a nehodnoť osobu.',
+    'Rozlíš súčasné a bývalé funkcie, členstvo v strane, kandidatúru a členstvo v politickej skupine. Jedno nevyvodzuj z druhého. Nespájaj záznamy len na základe rovnakého mena. Oddeľ doložené fakty od tvrdení a obvinení; pripíš ich zdroju. Nešpekuluj a nehodnoť osobu.',
     'Ak nemáš prístup na web alebo sa údaje nedajú overiť či si odporujú, povedz to. Nevymýšľaj dátumy, odkazy ani citácie.'
   ].join('\n\n');
 }
