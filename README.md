@@ -25,6 +25,16 @@ Use a leading slash and no trailing slash. Omit `BASE_PATH` for a custom domain 
 
 No API key is needed. To enable the corrections contact, copy `.env.example` to `.env`, set `VITE_CORRECTIONS_URL` to a public HTTPS or `mailto:` URL, and rebuild. Without it, the site provides a corrections template without suggesting the message has been sent.
 
+## GitHub Pages deployment
+
+The workflow in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) checks types, runs tests, builds the static site, and deploys it on every push to `main`. It can also be started manually from the **Actions** tab.
+
+1. In `tatko-org/kto-politik`, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source.
+2. Push the workflow to `main` (or run **Deploy to GitHub Pages** manually after enabling Pages).
+3. Once the workflow succeeds, visit **https://tatko-org.github.io/kto-politik/**.
+
+The build reads the base path from GitHub Pages configuration, so assets and links work under `/kto-politik`. Optionally set the repository Actions variable `VITE_CORRECTIONS_URL` to enable the corrections contact; no secrets are required.
+
 ## Coverage and updates
 
 - The initial snapshot in [`src/lib/data/catalog.json`](src/lib/data/catalog.json) was checked on **8 December 2026**. It covers the 53 entries returned by the Ministry of Interior registry’s **Aktívne** filter across three pages, plus sourced roles from the Slovak government list, the European Parliament’s list for Slovakia, and documented party chairs in the registry. Some parties have no documented person in the catalog.
