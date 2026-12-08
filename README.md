@@ -23,7 +23,7 @@ BASE_PATH=/kto-politik npm run build
 
 Use a leading slash and no trailing slash. Omit `BASE_PATH` for a custom domain or root-level site. This is a build-time setting; deploy the contents of `build/` as usual, not a nested `build/kto-politik/` directory. When previewing a subpath build, use the same setting (`BASE_PATH=/kto-politik npm run preview`) and open `/kto-politik/`. For GitHub Pages, publish with the Pages Actions artifact workflow (or add a `.nojekyll` file if publishing from a branch) so the `_app/` directory is served.
 
-No API key is needed. To enable the corrections contact, copy `.env.example` to `.env`, set `VITE_CORRECTIONS_URL` to a public HTTPS or `mailto:` URL, and rebuild. Without it, the site provides a corrections template without suggesting the message has been sent.
+No API key is needed. Corrections open a [new GitHub issue](https://github.com/tatko-org/kto-politik/issues/new) with the correction template prefilled by default. To override this destination, copy `.env.example` to `.env`, set `VITE_CORRECTIONS_URL` to a public HTTPS or `mailto:` URL, and rebuild.
 
 ## GitHub Pages deployment
 
@@ -33,7 +33,7 @@ The workflow in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-
 2. Push the workflow to `main` (or run **Deploy to GitHub Pages** manually after enabling Pages).
 3. Once the workflow succeeds, visit **https://tatko-org.github.io/kto-politik/**.
 
-The build reads the base path from GitHub Pages configuration, so assets and links work under `/kto-politik`. Optionally set the repository Actions variable `VITE_CORRECTIONS_URL` to enable the corrections contact; no secrets are required.
+The build reads the base path from GitHub Pages configuration, so assets and links work under `/kto-politik`. Optionally set the repository Actions variable `VITE_CORRECTIONS_URL` to override the default GitHub Issues destination; no secrets are required.
 
 ## Coverage and updates
 

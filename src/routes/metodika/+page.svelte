@@ -17,7 +17,8 @@
   ];
   const correctionTemplate = 'Odkaz na záznam:\nÚdaj, ktorý treba opraviť:\nNavrhovaná oprava:\nOdkaz na verejný zdroj a dátum:';
   const configured = import.meta.env.VITE_CORRECTIONS_URL?.trim();
-  const contact = configured && /^(?:https:\/\/[^\s]+|mailto:[^\s]+)$/i.test(configured) ? configured : undefined;
+  const issueUrl = `https://github.com/tatko-org/kto-politik/issues/new?${new URLSearchParams({ body: correctionTemplate })}`;
+  const contact = configured && /^(?:https:\/\/[^\s]+|mailto:[^\s]+)$/i.test(configured) ? configured : issueUrl;
 </script>
 
 <svelte:head>
@@ -68,11 +69,7 @@
         <span class="label-icon"><FileCheck size={20} aria-hidden="true" /></span>
         <h2 class="mt-3 text-lg font-bold tracking-tight" id="opravy">Návrh opravy</h2>
         <p class="mt-2 text-sm leading-relaxed text-muted">Uveďte odkaz na profil, navrhovanú zmenu a verejný zdroj, podľa ktorého sa dá overiť.</p>
-        {#if contact}
-          <a class="btn btn-primary btn-sm mt-4" href={contact} rel="noreferrer">Otvoriť kontakt na správcu <ArrowUpRight size={16} aria-hidden="true" /></a>
-        {:else}
-          <p class="mt-2 text-sm leading-relaxed text-muted">Táto verzia nemá nastavený kontakt na správcu. Šablónu si môžete pripraviť; stránka ju nikam neodosiela.</p>
-        {/if}
+        <a class="btn btn-primary btn-sm mt-4" href={contact} rel="noreferrer">Nahlásiť opravu <ArrowUpRight size={16} aria-hidden="true" /></a>
         <div class="mt-4"><CopyText text={correctionTemplate} label="Kopírovať šablónu" preview="Zobraziť šablónu" /></div>
       </section>
     </div>
